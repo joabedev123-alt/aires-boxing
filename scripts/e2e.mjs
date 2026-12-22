@@ -15,7 +15,8 @@ async function open(width, path, height = width < 768 ? 844 : 900) {
   const page = await browser.newPage({ viewport: { width, height }, reducedMotion: "reduce" });
   page.on("console", (m) => m.type() === "error" && !/status of (404|422|503)/.test(m.text()) && fail(`${path}@${width} console: ${m.text()}`));
   page.on("pageerror", (e) => fail(`${path}@${width} pageerror: ${e.message}`));
-  const res = await page.goto(base + path, { waitUntil: "load", timeout: 90000 });
+  const go = () => page.goto(base + path, { waitUntil: "load", timeout: 90000 });
+  const res = await go().catch(() => go()); // uma nova tentativa para falhas de rede
   await page.waitForLoadState("networkidle", { timeout: 10000 }).catch(() => {});
   if (res.status() !== 200) fail(`${path} status ${res.status()}`);
   return page;
