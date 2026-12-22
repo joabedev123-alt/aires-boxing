@@ -8,3 +8,6 @@ next-env.d.ts
 .vercel
 # Originais do cliente (fotos brutas, capturas de tela e video): ficam fora do repositorio
 /imagens/
+
+.vercel
+.env*
