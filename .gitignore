@@ -1,0 +1,10 @@
+node_modules/
+.next/
+.env
+.env.local
+*.tsbuildinfo
+next-env.d.ts
+/screenshots/
+.vercel
+# Originais do cliente (fotos brutas, capturas de tela e video): ficam fora do repositorio
+/imagens/

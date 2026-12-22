@@ -1,0 +1,174 @@
+{
+"common": {
+  "skip": "Saltar al contenido", "start": "Comienza a entrenar", "startJourney": "Comienza tu entrenamiento", "directions": "Cómo llegar", "call": "Llama a tu entrenador", "callNow": "Llamar",
+  "meetCoach": "Conoce a tu entrenador", "explorePrograms": "Ver programas de boxeo", "discoverStory": "Descubre su historia", "viewGallery": "Ver galería completa", "contactUs": "Contáctanos", "contactCoach": "Contacta a tu entrenador",
+  "requestInfo": "Pedir información", "askFirst": "Pregunta por tu primera clase", "menu": "Abrir menú", "close": "Cerrar", "google": "Abrir en Google Maps", "apple": "Abrir en Apple Maps",
+  "copy": "Copiar dirección", "copied": "Dirección copiada", "copyFail": "No se pudo copiar. Selecciona la dirección manualmente.", "sms": "Envía un SMS", "email": "Enviar un correo",
+  "mapLoad": "Cargar mapa interactivo", "mapNote": "El mapa es de Google y se carga solo cuando lo pides.", "mapTitle": "Mapa del lugar de entrenamiento en Sandy, Utah",
+  "confirmNote": "Dirección de referencia. Confírmala con el Coach Claudio antes de tu primera visita.", "scroll": "Desliza", "language": "Idioma", "place": "Sandy, Utah — EE. UU.",
+  "phone": "Teléfono", "emailLabel": "Correo", "address": "Dirección", "venue": "Lugar de entrenamiento"
+},
+"nav": { "main": "Navegación principal", "home": "Inicio", "about": "Coach", "training": "Entrena", "programs": "Programas de boxeo", "facility": "Lugar de entrenamiento", "benefits": "Beneficios", "legacy": "Legado", "gallery": "Galería", "location": "Ubicación", "partnerships": "Alianzas", "contact": "Contacto", "privacy": "Política de privacidad", "coach": "Conoce al entrenador", "career": "Trayectoria y legado", "benefitsFull": "Beneficios del boxeo" },
+"footer": { "description": "Entrenamiento profesional de boxeo basado en experiencia, disciplina y pasión por el deporte.", "slogan1": "Entrena con propósito.", "slogan2": "Boxea con confianza.", "explore": "Explorar", "information": "Información", "touch": "Contacto", "rights": "Todos los derechos reservados." },
+"meta": {
+  "home": { "title": "Clases de boxeo en Sandy, Utah | Aires Boxing – Coach Claudio Aires", "description": "Entrenamiento profesional de boxeo en Sandy, Utah con el Coach Claudio Aires. Conoce el entrenamiento, los beneficios y cómo planear tu primera sesión." },
+  "about": { "title": "Conoce al Coach Claudio Aires | Entrenador de boxeo en Utah", "description": "29 años como atleta y entrenador de boxeo, con trayectoria en el boxeo olímpico brasileño. Ahora en Sandy, Utah." },
+  "programs": { "title": "Programas de boxeo en Sandy, Utah | Aires Boxing", "description": "Aprende boxeo, mejora tu condición o perfecciona tu técnica con el Coach Claudio Aires en Sandy, Utah." },
+  "benefits": { "title": "Beneficios del boxeo | Condición física, disciplina y confianza", "description": "Cómo el boxeo puede apoyar la condición cardiovascular, la coordinación, la concentración y la confianza." },
+  "gym": { "title": "Lugar de entrenamiento de boxeo en Sandy, Utah | Aires Boxing", "description": "Dónde entrenar con el Coach Claudio Aires en Sandy, Utah, y cómo planear tu visita." },
+  "career": { "title": "Trayectoria y legado | Coach Claudio Aires", "description": "Una vida en el boxeo: trayectoria brasileña, experiencia internacional y desarrollo de atletas." },
+  "gallery": { "title": "Galería de boxeo | Aires Boxing", "description": "Entrenamientos, competencias, archivo y experiencia internacional del Coach Claudio Aires." },
+  "location": { "title": "Ubicación del entrenamiento de boxeo en Sandy, UT | Aires Boxing", "description": "Encuentra Aires Boxing en Sandy, Utah. Cómo llegar, teléfono y correo del Coach Claudio Aires." },
+  "partnerships": { "title": "Alianzas en el boxeo | Aires Boxing", "description": "Gimnasios, organizaciones, entrenadores, eventos y marcas: propón una colaboración." },
+  "contact": { "title": "Contacta al Coach Claudio Aires | Boxeo en Sandy, Utah", "description": "Llama, envía un SMS, un correo o un mensaje al Coach Claudio Aires sobre clases de boxeo en Sandy, Utah." },
+  "privacy": { "title": "Política de privacidad | Aires Boxing", "description": "Cómo este sitio trata la información que nos envías." }
+},
+"photos": {
+  "ringFlags": { "alt": "Tres boxeadores posando en un ring bajo una fila de banderas de varios países", "caption": "En el ring entre asaltos" },
+  "handWraps": { "alt": "Un entrenador vendando la mano de un joven boxeador antes de un combate", "caption": "Vendajes: la preparación empieza antes de la campana" },
+  "cornerTeam": { "alt": "El entrenador y otro miembro del equipo junto a un boxeador de uniforme rojo en un evento", "caption": "Día de combate con la esquina" },
+  "medalAthlete": { "alt": "Un boxeador con medalla junto al entrenador al lado de un ring", "caption": "Atleta y entrenador después de competir" },
+  "twoMedalists": { "alt": "El entrenador con dos atletas con chaquetas del equipo de Brasil que muestran medallas", "caption": "Con dos atletas del equipo brasileño" },
+  "panAm": { "alt": "Delegación brasileña de boxeo posando en el ring con medallas y la bandera de Brasil", "caption": "Delegación brasileña — Juegos Panamericanos, Winnipeg, Canadá, 1999" },
+  "portrait": { "alt": "El Coach Claudio Aires con los brazos cruzados y chaqueta del equipo de Brasil", "caption": "Coach Claudio Aires con la chaqueta de Brasil" },
+  "teamReception": { "alt": "El entrenador con una boxeadora, ambos con chaquetas del equipo de Brasil", "caption": "Con una atleta del equipo brasileño" },
+  "painting": { "alt": "Pintura de un boxeador con guantes rojos en un ring", "caption": "Pintura de boxeo del archivo personal" },
+  "korea": { "alt": "El entrenador saluda a un representante en un gimnasio de la Asociación de Boxeo de Corea", "caption": "Intercambio deportivo con la Asociación de Boxeo de Corea" },
+  "eventHandshake": { "alt": "El entrenador con chaqueta de Brasil saluda a un invitado en un evento de boxeo", "caption": "En un evento internacional" },
+  "eventEvening": { "alt": "El entrenador y un invitado sonríen en un evento nocturno", "caption": "Encuentro en un evento internacional" },
+  "championships2019": { "alt": "El entrenador con un invitado en una cena de un campeonato de boxeo de 2019", "caption": "Evento de campeonato de boxeo, 2019" },
+  "championshipPress": { "alt": "El entrenador junto a un invitado frente a un panel de un campeonato mundial de boxeo", "caption": "En un campeonato mundial de boxeo" }
+},
+"home": {
+  "hero": { "eyebrow": "Entrenamiento profesional de boxeo — Sandy, Utah", "l1": "Entrena con", "l2": "propósito.", "l3": "Boxea con", "l4": "confianza.", "text": "Descubre el poder del boxeo con el Coach Claudio Aires. Desarrolla tus habilidades, mejora tu condición física y entrena con propósito junto a un profesional con 29 años de experiencia como atleta y entrenador.", "line": "Entrenamiento profesional • Boxeo • Sandy, Utah" },
+  "authority": [ { "big": "29", "unit": "años", "label": "De experiencia en boxeo" }, { "big": "Pro", "unit": "", "label": "Entrenamiento profesional" }, { "big": "Olímpico", "unit": "", "label": "Trayectoria como entrenador" }, { "big": "Sandy", "unit": "UT", "label": "Lugar de entrenamiento" } ],
+  "coach": { "eyebrow": "01 / Conoce a tu entrenador", "title": ["Experiencia real.", "Entrenamiento profesional."], "p": ["Claudio Marcio Aires aporta 29 años de experiencia como atleta y entrenador de boxeo, con conocimiento técnico, disciplina y un compromiso de por vida con el deporte.", "Su trayectoria en el boxeo olímpico brasileño refleja un camino profesional dedicado al desarrollo de atletas y a la excelencia deportiva.", "Si estás dando tus primeros pasos o quieres perfeccionar tu técnica, el Coach Claudio ofrece un enfoque profesional centrado en el aprendizaje, la disciplina y el progreso personal."], "points": ["Experiencia profesional en boxeo", "Conocimiento técnico", "Desarrollo de atletas", "Trayectoria deportiva internacional"] },
+  "programs": { "eyebrow": "02 / Encuentra tu entrenamiento", "title": ["Cada asalto", "tiene un propósito."], "text": "El boxeo no es solo para competidores. Descubre un entrenamiento pensado según tus metas, experiencia y compromiso.", "note": "El formato, el nivel y el horario se acuerdan directamente con el entrenador." },
+  "benefits": { "eyebrow": "03 / Más que ejercicio", "title": ["Cuerpo fuerte.", "Mente aguda."], "text": "El boxeo desafía tu cuerpo, desarrolla habilidades y fomenta la disciplina. Puede apoyar la condición física, la confianza y la mejora continua.", "cta": "Descubre los beneficios" },
+  "beginners": { "title": ["Todo boxeador", "empezó", "algún día."], "text": "No necesitas experiencia para dar el primer paso. Conoce los fundamentos del deporte y un entrenamiento adecuado a tu experiencia y metas.", "points": ["Aprende los fundamentos", "Desarrolla tu técnica", "Gana confianza", "Progresa con guía profesional"] },
+  "philosophy": { "eyebrow": "04 / El método Aires", "title": ["Disciplina.", "Técnica.", "Respeto."], "items": [ { "t": "Disciplina", "d": "La constancia y la dedicación son la base del desarrollo deportivo." }, { "t": "Técnica", "d": "Los buenos fundamentos y la guía profesional apoyan el progreso técnico." }, { "t": "Respeto", "d": "El boxeo se construye con deportividad, responsabilidad y respeto." } ] },
+  "facility": { "eyebrow": "05 / Tu lugar de entrenamiento", "title": ["Donde la disciplina", "es dedicación."], "text": "Entrenamiento profesional de boxeo en Sandy, Utah. Contacta al Coach Claudio Aires para conocer las opciones disponibles y planear tu visita.", "cta": "Conoce el lugar" },
+  "legacy": { "eyebrow": "06 / Una vida en el boxeo", "title": ["Un legado hecho", "en el deporte."], "text": "Una trayectoria formada por el boxeo, la disciplina y la experiencia internacional. Conoce la historia del Coach Claudio Aires y su compromiso con los atletas.", "cta": "Explora el legado", "timeline": [ { "y": "1999", "t": "Juegos Panamericanos, Winnipeg" }, { "y": "2019", "t": "Evento internacional de boxeo" }, { "y": "Hoy", "t": "Entrenando en Sandy, Utah" } ] },
+  "gallery": { "eyebrow": "07 / Dentro del deporte", "title": ["Detrás de", "cada asalto."] },
+  "location": { "eyebrow": "08 / Boxeo en Sandy, Utah", "title": ["Tu próximo asalto", "está más cerca", "de lo que crees."], "text": "¿Buscas entrenamiento profesional de boxeo en Sandy, Utah? Contacta al Coach Claudio Aires para conocer las opciones en el valle de Salt Lake.", "nearby": "Fácil de planear desde" },
+  "faq": { "eyebrow": "09 / Tus preguntas", "title": ["¿Listo para tu", "primer asalto?"] },
+  "final": { "title": ["Tu próximo asalto", "comienza aquí."], "text": "Da el primer paso en el boxeo. Contacta al Coach Claudio Aires y descubre el entrenamiento profesional en Sandy, Utah." }
+},
+"focus": [
+  { "t": "Boxeo inicial", "d": "Aprende los fundamentos y construye una base técnica sólida.", "who": "Personas sin experiencia o que regresan tras una pausa.", "level": "Sin experiencia previa", "goals": ["Postura y guardia", "Golpes básicos", "Moverse con equilibrio"], "gains": ["Coordinación", "Confianza al aprender"] },
+  { "t": "Boxeo fitness", "d": "Una forma atractiva de mejorar la condición física con boxeo.", "who": "Quien busca una rutina activa basada en movimientos de boxeo.", "level": "Cualquier nivel", "goals": ["Condición", "Constancia", "Ritmo"], "gains": ["Capacidad cardiovascular", "Resistencia"] },
+  { "t": "Entrenamiento técnico", "d": "Perfecciona juego de piernas, coordinación, defensa y técnica.", "who": "Practicantes que ya conocen lo básico.", "level": "Con experiencia", "goals": ["Juego de piernas", "Defensa", "Sincronía"], "gains": ["Precisión", "Agilidad"] },
+  { "t": "Desarrollo de atletas", "d": "Entrenamiento enfocado en el rendimiento y el progreso técnico.", "who": "Atletas que compiten o piensan competir.", "level": "Experimentado", "goals": ["Rendimiento", "Lectura del ring", "Preparación"], "gains": ["Progreso técnico", "Disciplina deportiva"] }
+],
+"benefitList": [
+  { "i": "heart-pulse", "t": "Salud cardiovascular", "d": "Mejora tu condición con movimiento activo y ejercicio estructurado." },
+  { "i": "lightning-charge", "t": "Fuerza y resistencia", "d": "Desarrolla fuerza, aguante y resistencia física." },
+  { "i": "bullseye", "t": "Enfoque y disciplina", "d": "Practica la concentración, la constancia y el autocontrol." },
+  { "i": "compass", "t": "Coordinación y agilidad", "d": "Desarrolla sincronía, movimiento, equilibrio y coordinación." },
+  { "i": "shield-check", "t": "Confianza", "d": "Gana seguridad aprendiendo y progresando." },
+  { "i": "check-circle", "t": "Manejo del estrés", "d": "Una forma activa de manejar la tensión diaria." }
+],
+"faq": [
+  { "q": "¿Necesito experiencia previa?", "a": "No. Puedes empezar por los fundamentos. Cuéntale al entrenador tu experiencia y tus metas para definir el entrenamiento." },
+  { "q": "¿Dónde son los entrenamientos?", "a": "El lugar de referencia es Factum CrossFit, Boxing, Kickboxing & MMA, 8383 South 700 West, Sandy, Utah. Confírmalo con el entrenador antes de tu primera visita." },
+  { "q": "¿Quién es el Coach Claudio Aires?", "a": "Cláudio Marcio Aires es un entrenador brasileño con 29 años de experiencia como atleta y entrenador, con trayectoria en el boxeo olímpico de Brasil." },
+  { "q": "¿Cuáles son los beneficios del boxeo?", "a": "Puede apoyar la condición cardiovascular, la fuerza, la resistencia, la coordinación, la concentración y la confianza. Los resultados varían según la persona." },
+  { "q": "¿El boxeo ayuda a mejorar mi condición física?", "a": "El entrenamiento regular es ejercicio activo que puede contribuir a tu condición. Si tienes algún problema de salud, consulta antes a un profesional médico." },
+  { "q": "¿Cómo empiezo?", "a": "Llama, envía un SMS o un correo, o usa el formulario. Comparte tus metas y coordina tu primera visita." },
+  { "q": "¿Hay sesiones privadas?", "a": "Los formatos y la disponibilidad se confirman directamente con el entrenador. Pregúntale por el entrenamiento individual." },
+  { "q": "¿Qué equipo necesito?", "a": "Pregunta antes de tu primera sesión qué debes llevar. La ropa deportiva cómoda es un buen punto de partida." },
+  { "q": "¿Cómo contacto al entrenador?", "a": "Teléfono o SMS: +1 (801) 970-1398. Correo: airesboxe@gmail.com." }
+],
+"about": {
+  "hero": { "eyebrow": "Conoce al Coach Claudio Aires", "title": ["La experiencia.", "La disciplina.", "El entrenador."], "text": "Veintinueve años dentro del deporte, como atleta y como entrenador." },
+  "bio": { "title": "Un camino profesional", "p": ["Cláudio Marcio Aires es un entrenador de boxeo brasileño que trabaja en Estados Unidos, donde se le conoce como Coach Claudio Aires.", "Sus 29 años de experiencia abarcan los dos lados de las cuerdas: como atleta y como entrenador. AIRES BOXING es el proyecto deportivo que continúa ese trabajo."], "facts": [ { "k": "29 años", "v": "Como atleta y entrenador" }, { "k": "Brasil", "v": "Trayectoria en el boxeo olímpico" }, { "k": "Utah", "v": "Entrenando en Sandy" } ] },
+  "olympic": { "title": "Boxeo olímpico brasileño", "p": "La trayectoria del Coach Claudio incluye su trabajo como entrenador en la Selección Brasileña de Boxeo Olímpico, donde la preparación, la técnica y la responsabilidad con el atleta son lo primero." },
+  "international": { "title": "Experiencia internacional", "p": "El boxeo llevó este camino más allá de Brasil, incluido un intercambio deportivo con la Asociación de Boxeo de Corea." },
+  "philosophy": { "title": "Filosofía de entrenamiento", "p": "Disciplina, técnica, respeto y desarrollo: el estándar de cada sesión." },
+  "guidance": { "title": "Por qué aprender con un entrenador", "p": ["El boxeo es un deporte técnico. Aprender postura, movimiento y defensa con guía profesional ayuda a formar buenos hábitos desde el primer día.", "Un entrenador también ajusta el ritmo a tu experiencia, exige equipo de protección y cuida tu progresión."] },
+  "docTitle": "Momentos del camino",
+  "cta": "Entrena con experiencia."
+},
+"programs": {
+  "hero": { "title": ["Cada asalto", "te hace", "más fuerte."], "text": "Entrenamiento para distintas personas y distintas metas." },
+  "intro": { "title": "Empieza por tu meta", "p": "Algunos quieren aprender un deporte nuevo. Otros quieren moverse más, pulir la técnica o competir. La primera conversación es sobre dónde estás y adónde quieres llegar." },
+  "goals": ["Aprender boxeo", "Mejorar la condición", "Desarrollar técnica", "Ganar confianza", "Mejorar la coordinación", "Desarrollo atlético"],
+  "programsTitle": "Áreas de entrenamiento",
+  "labels": { "who": "Para quién", "goals": "Objetivos", "level": "Nivel", "gains": "Puede ayudar a desarrollar" },
+  "method": { "title": "Qué trabaja el boxeo", "items": [ { "t": "Fundamentos", "d": "Postura, guardia y golpes básicos." }, { "t": "Juego de piernas", "d": "Entrar y salir con equilibrio." }, { "t": "Coordinación", "d": "Conectar ojos, manos y pies." }, { "t": "Técnica", "d": "Ejecución limpia y controlada." }, { "t": "Acondicionamiento", "d": "El aguante para mantener la forma." }, { "t": "Defensa", "d": "Guardia, movimiento de cabeza y distancia." } ] },
+  "steps": { "title": "Cómo empezar", "items": [ { "t": "Contacta al entrenador", "d": "Llamada, SMS, correo o formulario." }, { "t": "Habla de tus metas", "d": "Cuéntale tu experiencia y lo que buscas." }, { "t": "Planea tu entrenamiento", "d": "Acuerden formato, horario y qué llevar." } ] },
+  "cta": "Encuentra tu razón para entrenar."
+},
+"benefits": {
+  "hero": { "title": ["Más que", "un deporte.", "Más que", "un ejercicio."] },
+  "physical": { "title": "Beneficios físicos", "p": "El boxeo combina movimiento, repetición e intervalos de esfuerzo.", "items": ["Salud cardiovascular", "Resistencia física", "Fuerza", "Agilidad", "Equilibrio", "Coordinación"] },
+  "mental": { "title": "Beneficios mentales y personales", "p": "Aprender un deporte técnico pide atención y paciencia.", "items": ["Enfoque", "Disciplina", "Confianza", "Constancia", "Manejo del estrés", "Desarrollo personal"] },
+  "sporting": { "title": "Beneficios deportivos", "p": "Habilidades propias del boxeo, asalto tras asalto.", "items": ["Fundamentos del boxeo", "Desarrollo técnico", "Juego de piernas", "Sincronía", "Defensa", "Conciencia deportiva"] },
+  "beginners": { "title": "Boxeo para principiantes", "p": "Personas sin experiencia pueden conocer los fundamentos y preguntar al entrenador qué opciones les convienen. Aprender técnica no obliga a competir." },
+  "safety": { "title": "Entrena con responsabilidad", "p": "El boxeo es un deporte de contacto y conlleva un riesgo real de lesiones, incluidas las de cabeza. Consulta a un profesional médico antes de empezar si tienes alguna duda de salud.", "items": [ { "t": "Guía profesional", "d": "Aprende técnica y normas de seguridad con un entrenador." }, { "t": "Equipo de protección", "d": "Usa vendas, guantes y la protección que tu actividad requiera." }, { "t": "Progresión gradual", "d": "Aumenta volumen e intensidad poco a poco." }, { "t": "Conoce tus límites", "d": "Detente e informa si sientes dolor, mareo o molestias." }, { "t": "Ambiente responsable", "d": "Respeta a compañeros, entrenadores y reglas del gimnasio." } ] },
+  "faqTitle": "Preguntas para empezar",
+  "faq": [ { "q": "¿Tengo que hacer sparring o competir?", "a": "Dile al entrenador qué buscas en el boxeo. Habla sobre contacto y sparring antes de participar." }, { "q": "¿El boxeo me hará bajar de peso?", "a": "Es ejercicio físico, pero ningún resultado está garantizado. Los cambios dependen de muchos factores, como la alimentación y la salud." }, { "q": "¿Hay límite de edad?", "a": "Las edades atendidas se confirman directamente con el entrenador." }, { "q": "No estoy en forma. ¿Puedo empezar?", "a": "Consulta a un profesional médico si tienes dudas y cuéntale al entrenador tu punto de partida para definir el ritmo." } ],
+  "cta": ["Descubre lo que", "el boxeo puede", "hacer por ti."]
+},
+"gym": {
+  "hero": { "title": ["Hecho para", "el trabajo."], "text": "El lugar de entrenamiento del Coach Claudio Aires en Sandy, Utah." },
+  "env": { "title": "El ambiente de entrenamiento", "p": ["El lugar de referencia es Factum CrossFit, Boxing, Kickboxing & MMA, en Sandy. AIRES BOXING es el proyecto de entrenamiento del Coach Claudio; el local es un establecimiento independiente.", "Pregunta por el espacio, el equipo disponible y los horarios antes de tu visita."] },
+  "coaching": { "title": "Entrenamiento profesional", "p": "Un buen espacio importa; la guía que recibes dentro importa más. El Coach Claudio aporta 29 años de boxeo a tu forma de aprender, practicar y progresar." },
+  "floor": "Desde el deporte", "floorNote": "Fotos documentales de entrenamientos y competencias. No muestran necesariamente el local de Sandy.",
+  "visit": { "title": "Planea tu visita" },
+  "cta": ["Tu entrenamiento", "comienza aquí."], "plan": "Planea tu visita"
+},
+"career": {
+  "hero": { "title": ["Una vida", "dedicada", "al boxeo."], "text": "Un registro documental de deporte, trabajo y desarrollo de atletas." },
+  "journey": { "title": "Trayectoria profesional", "p": ["Claudio Marcio Aires lleva 29 años en el boxeo como atleta y entrenador.", "Su trayectoria incluye el trabajo como entrenador en la Selección Brasileña de Boxeo Olímpico. Hoy entrena en Utah."] },
+  "archive": { "title": "Archivo histórico", "p": "Winnipeg, Canadá, 1999: la delegación brasileña de boxeo en los Juegos Panamericanos. La fotografía es un registro del equipo y no atribuye por sí sola resultados a ninguna persona." },
+  "brazil": { "title": "El boxeo brasileño", "p": "Años de verde y amarillo, trabajando junto a atletas." },
+  "international": { "title": "Experiencia internacional", "p": "Intercambios y eventos con la comunidad del boxeo." },
+  "development": { "title": "Desarrollo de atletas", "p": "La preparación está en los detalles: las vendas, el calentamiento, la esquina y la charla antes de la campana." },
+  "timeline": { "title": "Momentos documentados", "items": [ { "y": "1999", "t": "Juegos Panamericanos", "d": "Delegación brasileña en Winnipeg, Canadá." }, { "y": "2019", "t": "Campeonato de boxeo", "d": "Asistencia a un evento de un campeonato internacional." } ], "note": "Solo se incluyen fechas respaldadas por el archivo." },
+  "galleryTitle": "Galería del legado",
+  "cta": ["Experiencia.", "Conocimiento.", "Dedicación."], "ctaButton": "Entrena con el Coach Claudio"
+},
+"galleryPage": { "hero": { "title": ["Detrás de", "cada asalto."] }, "filters": { "label": "Filtrar fotos", "all": "Todo", "training": "Entrenamiento", "competitions": "Competencias", "career": "Trayectoria", "international": "Experiencia internacional" }, "videos": "Video", "videoLabel": "Video de entrenamiento", "cta": ["Sé parte del", "próximo asalto."], "open": "Ampliar foto", "prev": "Foto anterior", "next": "Foto siguiente", "viewer": "Visor de fotos" },
+"locationPage": {
+  "hero": { "eyebrow": "Entrenamiento de boxeo en Sandy, Utah", "title": ["Encuentra el", "camino al ring."], "text": "Descubre dónde entrenar con el Coach Claudio Aires y planea tu visita en Sandy, Utah." },
+  "info": "Información de ubicación", "directions": "Cómo llegar",
+  "nearby": { "title": "Zonas cercanas", "p": "Puedes llegar a Sandy desde distintos puntos del valle de Salt Lake. Son comunidades vecinas, no sucursales." },
+  "before": { "title": "Antes de tu visita", "p": "Pregunta al entrenador por:", "items": ["Disponibilidad", "Horarios", "Modalidades", "Equipo que debes llevar", "Tu primera sesión"] },
+  "cta": ["¿Listo para", "subir", "al ring?"]
+},
+"partnershipsPage": {
+  "hero": { "title": ["Construyendo el", "futuro del boxeo."] },
+  "collab": { "title": "Colaboración profesional", "p": "AIRES BOXING está abierto a conversar con personas y organizaciones que quieran desarrollar el deporte con responsabilidad." },
+  "types": { "title": "Con quién queremos hablar", "items": ["Gimnasios de boxeo", "Organizaciones deportivas", "Entrenadores", "Eventos deportivos", "Proyectos de desarrollo de atletas", "Marcas deportivas"] },
+  "background": { "title": "Lo que aporta el entrenador", "p": "29 años como atleta y entrenador, trayectoria en el boxeo olímpico brasileño y experiencia deportiva internacional." },
+  "formTitle": "Propón una alianza", "submit": "Trabajemos juntos"
+},
+"contactPage": {
+  "hero": { "title": ["Da el", "primer paso."], "text": "Elige el canal que te resulte más fácil." },
+  "direct": "Contacto directo", "formTitle": "Pide información de entrenamiento", "find": "Encuentra el lugar de entrenamiento", "final": ["Tu camino en", "el boxeo", "comienza aquí."]
+},
+"form": {
+  "fullName": "Nombre completo", "organization": "Organización", "email": "Correo electrónico", "phone": "Teléfono", "experience": "Nivel de experiencia", "goal": "Meta de entrenamiento", "method": "Forma de contacto preferida", "interest": "Interés de la alianza", "message": "Mensaje",
+  "consent": "Acepto que me contacten sobre mi solicitud, según la", "choose": "Elige una opción", "optional": "opcional",
+  "experienceOptions": { "none": "Sin experiencia", "beginner": "Principiante", "intermediate": "Intermedio", "advanced": "Avanzado", "competitive": "Atleta competitivo" },
+  "goalOptions": { "learn": "Aprender boxeo", "fitness": "Mejorar mi condición", "technique": "Desarrollar técnica", "confidence": "Ganar confianza", "athletic": "Desarrollo atlético", "other": "Otra" },
+  "methodOptions": { "phone": "Llamada", "sms": "SMS", "email": "Correo" },
+  "sending": "Enviando…", "success": "Gracias. Tu mensaje fue enviado.", "errorTitle": "Tu mensaje no se envió.",
+  "unavailable": "La mensajería en línea no está disponible ahora. Llama, envía un SMS o un correo.", "rate": "Demasiados intentos. Espera unos minutos o contáctanos directamente.", "failed": "Algo falló de nuestro lado. Inténtalo de nuevo o contáctanos directamente.",
+  "errors": { "required": "Este campo es obligatorio.", "email": "Escribe un correo válido.", "phone": "Escribe un teléfono válido.", "long": "El texto es demasiado largo.", "consent": "Confirma que podemos contactarte." }
+},
+"privacyPage": {
+  "title": "Política de privacidad", "updated": "Última actualización: diciembre de 2026",
+  "sections": [
+    { "h": "Qué recopilamos", "p": "Solo lo que escribes en los formularios: nombre, correo, teléfono, organización (formulario de alianzas), nivel de experiencia, meta, forma de contacto preferida y tu mensaje." },
+    { "h": "Para qué lo usamos", "p": "Para responder tu solicitud y coordinar el contacto sobre entrenamiento o una alianza." },
+    { "h": "Cómo se entrega", "p": "Los mensajes se envían por correo a AIRES BOXING mediante un proveedor de envío de correo (Resend). Este sitio no guarda una base de datos de envíos. Tu dirección IP se conserva brevemente en la memoria del servidor para limitar el spam." },
+    { "h": "Mapas", "p": "El mapa interactivo se carga desde Google solo cuando presionas el botón. Google puede recopilar datos según su propia política. Los enlaces a Google Maps y Apple Maps abren esos servicios." },
+    { "h": "Cookies", "p": "El sitio no instala cookies de publicidad ni de seguimiento. Puede guardarse una cookie de preferencia de idioma." },
+    { "h": "Tus opciones", "p": "Puedes pedir acceder, corregir o eliminar lo que enviaste escribiendo a airesboxe@gmail.com. Según dónde vivas pueden aplicarse otros derechos." }
+  ],
+  "analytics": { "h": "Analítica", "p": "Este sitio usa Google Tag Manager para medir visitas y acciones como llamadas o clics en cómo llegar. No se envía el contenido de los formularios." }
+},
+"notFound": { "title": "Fuera del ring", "text": "La página que buscas no existe.", "cta": "Volver al inicio" }
+}
