@@ -29,7 +29,7 @@ export default function Privacy({ params }: PageProps<"/[locale]/privacy-policy"
           {all.map((s) => (
             <div key={s.h} className="mb-10"><h2 className="h-block">{s.h}</h2><p className="muted mt-3 leading-relaxed">{s.p}</p></div>
           ))}
-          <a href={contact.emailHref} className="font-bold underline underline-offset-4">{contact.email}</a>
+          <a href={contact.emailHref} className="inline-block py-3 font-bold underline underline-offset-4">{contact.email}</a>
         </div>
       </section>
     </>

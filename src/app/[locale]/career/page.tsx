@@ -30,6 +30,36 @@ export default function Career({ params }: PageProps<"/[locale]/career">) {
         </div>
       </section>
 
+      <section id="medals" className="section border-t border-gold/30 bg-black">
+        <div className="wrap">
+          <p className="eyebrow !text-gold">{t("medals.eyebrow")}</p>
+          <h2 className="h-section mt-4"><Lines lines={list<string[]>("career.medals.title")} /></h2>
+          <div className="mt-12 grid gap-12 lg:grid-cols-[7fr_5fr] lg:gap-20">
+            <figure className="m-0 border-l-4 border-gold pl-6 md:pl-8">
+              <blockquote>
+                {list<string[]>("career.medals.story").map((p) => <p key={p} className="lead mb-5">{p}</p>)}
+              </blockquote>
+              <figcaption className="eyebrow !text-gold">{t("medals.by")}</figcaption>
+              <div className="mt-10"><Photo id="robsonCoach" sizes="(min-width: 1024px) 50vw, 100vw" caption frameClassName="aspect-square max-w-xl" /></div>
+            </figure>
+            <ul className="self-start border-t border-gold/40">
+              {list<{ y: string; place: string; medal: string; name: string }[]>("career.medals.list").map((m) => (
+                <li key={m.name} className="grid grid-cols-[4.5rem_1fr] gap-4 border-b border-gold/40 py-5">
+                  <span className="font-display text-3xl font-black text-gold">{m.y}</span>
+                  <div>
+                    <h3 className="h-item">{m.name}</h3>
+                    <p className="muted mt-1 text-sm">{m.medal} · {m.place}</p>
+                  </div>
+                </li>
+              ))}
+            </ul>
+          </div>
+          <div className="mt-16">
+            <Gallery items={gallery.filter((g) => g.category === "medals" && g.key !== "robsonCoach")} />
+          </div>
+        </div>
+      </section>
+
       <section className="section bg-black">
         <div className="wrap">
           <p className="eyebrow !text-gold">1999 — Winnipeg</p>

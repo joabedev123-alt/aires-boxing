@@ -26,3 +26,8 @@
 
 ## Vídeo
 - [ ] O vídeo recebido é a filmagem de uma transmissão da SporTV (Lima 2019). Não foi publicado. Para a galeria ter vídeos, envie gravações próprias (treinos, academia, o treinador falando).
+
+## Medalhas e novas fotos
+- [ ] Aprovar o depoimento (o trecho sobre Adriana Araújo foi ajustado para "primeira brasileira a conquistar medalha olímpica no boxe").
+- [ ] Autorização de Robson Conceição, Esquiva Falcão e demais retratados.
+- [ ] Direitos das fotos de luta no Rio (parecem de fotógrafo profissional), da arte do Esquiva Falcão e da tela da SporTV.

@@ -105,9 +105,9 @@ export default function Home({ params }: PageProps<"/[locale]">) {
             </div>
             <p className="lead muted">{t("programs.text")}</p>
           </div>
-          <ul className="mt-14 grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
+          <ul className="-mx-5 mt-10 flex snap-x snap-mandatory scroll-px-5 gap-3 overflow-x-auto px-5 pb-2 sm:mx-0 sm:mt-14 sm:grid sm:grid-cols-2 sm:gap-4 sm:overflow-visible sm:px-0 sm:pb-0 xl:grid-cols-4">
             {focus.map((item, i) => (
-              <li key={item.t} className={i % 2 ? "xl:mt-16" : ""}>
+              <li key={item.t} className={`w-[78%] shrink-0 snap-start sm:w-auto ${i % 2 ? "xl:mt-16" : ""}`}>
                 <Link href="/programs" className="zoom group relative block aspect-[3/4]">
                   <Photo id={programPhotos[i]} sizes="(min-width: 1280px) 25vw, (min-width: 640px) 50vw, 100vw" frameClassName="aspect-[3/4]" />
                   <span aria-hidden="true" className="absolute inset-0 bg-gradient-to-t from-black via-black/55 to-transparent" />

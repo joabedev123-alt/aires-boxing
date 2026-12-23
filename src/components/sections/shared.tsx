@@ -44,7 +44,7 @@ export function LocationDetails({ headingLevel = "h3" }: { headingLevel?: "h2" |
       <dl className="mt-6 grid gap-5 text-sm">
         <div><dt className="eyebrow">{c("address")}</dt><dd className="mt-1 text-lg"><address className="not-italic">{location.full}</address><p className="muted mt-1 text-xs">{c("confirmNote")}</p></dd></div>
         <div><dt className="eyebrow">{c("phone")}</dt><dd className="mt-1"><a href={contact.phoneHref} className="inline-block py-1 font-display text-3xl font-extrabold hover:text-orange">{contact.phoneDisplay}</a></dd></div>
-        <div><dt className="eyebrow">{c("emailLabel")}</dt><dd className="mt-1"><a href={contact.emailHref} className="inline-block break-all py-1 text-base underline underline-offset-4">{contact.email}</a></dd></div>
+        <div><dt className="eyebrow">{c("emailLabel")}</dt><dd className="mt-1"><a href={contact.emailHref} className="inline-block break-all py-3 text-base underline underline-offset-4">{contact.email}</a></dd></div>
       </dl>
     </div>
   );

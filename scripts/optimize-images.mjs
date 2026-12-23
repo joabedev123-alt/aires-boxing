@@ -4,7 +4,10 @@ import { readdirSync, mkdirSync } from "node:fs";
 import { dirname, join } from "node:path";
 
 const root = "imagens";
-const dir = join(root, readdirSync(root)[0]);
+const folder = (prefix) => join(root, readdirSync(root).find((f) => f.startsWith(prefix)));
+const dir = folder("WhatsApp");
+const medals = folder("novas fotos");
+const medal = (id) => join(medals, `WhatsApp Image 2026-12-22 at ${id}.jpeg`);
 const src = (id) => join(dir, `WhatsApp Image 2026-12-22 at 13.58.${id}.jpeg`);
 
 // crop = [left, top, width, height] em pixels do original
@@ -23,12 +26,25 @@ const jobs = [
   { id: "07 (6)", out: "international/event-evening", tone: true },
   { id: "07 (7)", out: "international/championships-2019", tone: true },
   { id: "08", out: "international/championship-press", crop: [28, 652, 875, 840] },
+  // Medalhistas (pasta "novas fotos de medalhistas")
+  { file: "19.16.31", out: "medals/esquiva-falcao-london-2012" },
+  { file: "19.16.34 (1)", out: "medals/robson-coach-gold", crop: [12, 158, 1056, 1079] }, // remove cabeçalho do Instagram
+  { file: "19.16.34 (10)", out: "medals/coach-aiba" },
+  { file: "19.16.34 (2)", out: "medals/coach-sportv", crop: [20, 345, 1030, 675] },
+  { file: "19.16.34 (3)", out: "medals/robson-celebration", crop: [0, 160, 1080, 605] },
+  { file: "19.16.34 (4)", out: "medals/rio-fight" },
+  { file: "19.16.34 (5)", out: "medals/rio-referee" },
+  { file: "19.16.34 (6)", out: "medals/rio-victory" },
+  { file: "19.16.34 (7)", out: "medals/rio-leap" },
+  { file: "19.16.34 (8)", out: "medals/rio-arms-raised" },
+  { file: "19.16.34 (9)", out: "medals/rio-decision" },
+  { file: "19.16.34", out: "medals/robson-gold" },
 ];
 
-for (const { id, out, crop, tone } of jobs) {
+for (const { id, file: medalFile, out, crop, tone } of jobs) {
   const file = `public/images/${out}.jpg`;
   mkdirSync(dirname(file), { recursive: true });
-  let img = sharp(src(id)).rotate();
+  let img = sharp(medalFile ? medal(medalFile) : src(id)).rotate();
   if (crop) img = img.extract({ left: crop[0], top: crop[1], width: crop[2], height: crop[3] });
   if (tone) img = img.grayscale().linear(1.05, -4); // neutraliza a iluminação magenta do evento
   const info = await img

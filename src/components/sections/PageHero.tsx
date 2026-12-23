@@ -36,7 +36,7 @@ export function PageHero({ crumb, lines, eyebrow, text, image, variant = "type",
       <div className={`wrap ${variant === "split" ? "grid items-end gap-12 lg:grid-cols-[7fr_5fr]" : ""}`}>
         <div>
           <nav aria-label="Breadcrumb" className="mb-8 text-xs font-semibold uppercase tracking-widest text-metal">
-            <Link href="/" className="inline-block py-2 hover:text-orange">{n("home")}</Link>
+            <Link href="/" className="inline-block py-3.5 hover:text-orange">{n("home")}</Link>
             <span aria-hidden="true" className="mx-3 text-orange">/</span>
             <span aria-current="page">{crumb}</span>
           </nav>

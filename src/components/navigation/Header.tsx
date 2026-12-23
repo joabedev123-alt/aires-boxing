@@ -41,8 +41,8 @@ export function Header() {
 
   return (
     <header className={`fixed inset-x-0 top-0 z-40 transition-colors duration-300 ${scrolled ? "bg-black shadow-[0_1px_0_#303030]" : "bg-gradient-to-b from-black/90 to-transparent"}`}>
-      <div className={`overflow-hidden bg-black transition-[height] duration-300 ${scrolled ? "h-0" : "h-10 border-b border-line/70"}`} inert={scrolled}>
-        <div className="wrap flex h-10 items-center justify-between gap-4 text-xs font-semibold tracking-wider">
+      <div className={`overflow-hidden bg-black transition-[height] duration-300 ${scrolled ? "h-0" : "h-11 border-b border-line/70"}`} inert={scrolled}>
+        <div className="wrap flex h-11 items-center justify-between gap-4 text-xs font-semibold tracking-wider">
           <Link href="/location" className="flex min-h-9 items-center gap-2 uppercase hover:text-orange">
             <Icon name="geo-alt" className="text-orange" />{c("place")}
           </Link>
@@ -55,7 +55,7 @@ export function Header() {
       </div>
 
       <div className="wrap flex h-16 items-center justify-between gap-6 lg:h-[84px]">
-        <Link href="/" className="shrink-0"><Logo /></Link>
+        <Link href="/" className="flex min-h-11 shrink-0 items-center"><Logo /></Link>
 
         <nav aria-label={t("main")} className="hidden xl:block">
           <ul className="flex items-center gap-5 text-[0.8125rem] font-semibold uppercase tracking-wider 2xl:gap-8">

@@ -8,7 +8,7 @@ import { Icon } from "@/components/ui/Icon";
 type Item = { key: AssetKey; category: GalleryCategory };
 
 /** Mosaico em colunas + lightbox. O <dialog> nativo cuida de foco, Esc e retorno do foco. */
-export function Gallery({ items, filters = false, columns = "sm:columns-2 lg:columns-3" }: { items: Item[]; filters?: boolean; columns?: string }) {
+export function Gallery({ items, filters = false, columns = "columns-2 lg:columns-3" }: { items: Item[]; filters?: boolean; columns?: string }) {
   const t = useTranslations("galleryPage");
   const p = useTranslations("photos");
   const c = useTranslations("common");
@@ -35,15 +35,15 @@ export function Gallery({ items, filters = false, columns = "sm:columns-2 lg:col
           ))}
         </div>
       )}
-      <ul className={`gap-4 ${columns}`}>
+      <ul className={`gap-2 sm:gap-4 ${columns}`}>
         {shown.map((item, i) => {
           const a = assets[item.key];
           return (
-            <li key={item.key} className="mb-4 break-inside-avoid">
+            <li key={item.key} className="mb-2 break-inside-avoid sm:mb-4">
               <button type="button" onClick={() => open(i)} className="zoom group relative block w-full cursor-zoom-in" aria-label={`${t("open")}: ${p(`${item.key}.caption`)}`}>
-                <Image src={a.src} alt={p(`${item.key}.alt`)} width={a.width} height={a.height} sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" className="h-auto w-full" />
-                <span className="pointer-events-none absolute inset-x-0 bottom-0 flex items-end justify-between gap-3 bg-gradient-to-t from-black/90 to-transparent p-4 pt-10 text-left text-xs font-semibold text-offwhite">
-                  {p(`${item.key}.caption`)}<Icon name="arrows-angle-expand" className="shrink-0 text-orange" />
+                <Image src={a.src} alt={p(`${item.key}.alt`)} width={a.width} height={a.height} sizes="(min-width: 1024px) 33vw, 50vw" className="h-auto w-full" />
+                <span className="pointer-events-none absolute inset-x-0 bottom-0 flex items-end justify-between gap-3 bg-gradient-to-t from-black/90 to-transparent p-2 pt-8 sm:p-4 sm:pt-10 text-left text-xs font-semibold text-offwhite">
+                  <span className="hidden sm:inline">{p(`${item.key}.caption`)}</span><Icon name="arrows-angle-expand" className="ml-auto shrink-0 text-orange" />
                 </span>
               </button>
             </li>

@@ -15,7 +15,7 @@ export function LanguageSwitcher({ className = "" }: { className?: string }) {
     <div role="group" aria-label={t("language")} className={`flex items-center gap-1 ${className}`}>
       {routing.locales.map((l) => (
         <Link key={l} href={pathname} locale={l} hrefLang={l} lang={l} aria-label={names[l]} title={names[l]} aria-current={l === locale ? "true" : undefined} onClick={() => l !== locale && track("language_change")}
-          className={`flex min-h-9 min-w-9 items-center justify-center border-b-2 transition-opacity ${l === locale ? "border-orange" : "border-transparent opacity-55 hover:opacity-100"}`}>
+          className={`flex min-h-11 min-w-11 items-center justify-center border-b-2 transition-opacity ${l === locale ? "border-orange" : "border-transparent opacity-55 hover:opacity-100"}`}>
           <Flag locale={l} />
         </Link>
       ))}

@@ -23,3 +23,21 @@ Originais em `imagens/` (nome: `WhatsApp Image 2026-12-22 at 13.58.<id>.jpeg`). 
 | vídeo .mp4 (97 s) | Filmagem de TV: transmissão SporTV, Lima 2019 | **não publicado** | — | depende de direitos da emissora |
 
 Não há duplicatas exatas na pasta.
+
+## Medalhistas (pasta `novas fotos de medalhistas`)
+| Arquivo publicado (public/images/medals) | Legenda |
+|---|---|
+| robson-gold | Robson Conceição — Olympic gold, Rio 2016 |
+| robson-coach-gold | With Robson Conceição and the Olympic gold, Rio 2016 |
+| robson-celebration | Celebrating the gold, Rio 2016 |
+| rio-victory | Victory announced, Rio 2016 |
+| rio-fight | Robson Conceição in action, Rio 2016 |
+| rio-referee | In the Olympic ring, Rio 2016 |
+| rio-leap | Celebration in the ring, Rio 2016 |
+| rio-arms-raised | Arms raised, Rio 2016 |
+| rio-decision | A win on the way to gold, Rio 2016 |
+| esquiva-falcao-london-2012 | Esquiva Falcão — Olympic silver, London 2012 |
+| coach-sportv | SporTV interview: coach of the Brazilian national boxing team |
+| coach-aiba | At the International Boxing Association (AIBA) |
+
+Os cabeçalhos do Instagram foram recortados. A atribuição a Robson Conceição segue a informação do cliente.

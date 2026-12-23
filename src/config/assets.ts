@@ -16,13 +16,37 @@ export const assets = {
   eventEvening: a("international/event-evening", 768, 1024, "50% 30%"),
   championships2019: a("international/championships-2019", 768, 1024, "50% 30%"),
   championshipPress: a("international/championship-press", 875, 840, "50% 35%"),
+  robsonGold: a("medals/robson-gold", 1600, 1108, "50% 30%"),
+  robsonCoach: a("medals/robson-coach-gold", 1056, 1079, "50% 30%"),
+  robsonCelebration: a("medals/robson-celebration", 1080, 605, "50% 40%"),
+  rioVictory: a("medals/rio-victory", 1222, 818, "50% 40%"),
+  rioFight: a("medals/rio-fight", 1218, 810, "40% 40%"),
+  rioReferee: a("medals/rio-referee", 1210, 808, "55% 40%"),
+  rioLeap: a("medals/rio-leap", 1224, 814, "40% 40%"),
+  rioArmsRaised: a("medals/rio-arms-raised", 1230, 814, "50% 40%"),
+  rioDecision: a("medals/rio-decision", 1218, 818, "45% 40%"),
+  esquivaLondon: a("medals/esquiva-falcao-london-2012", 850, 567, "50% 40%"),
+  coachSportv: a("medals/coach-sportv", 1030, 675, "50% 50%"),
+  coachAiba: a("medals/coach-aiba", 1600, 900, "25% 40%"),
 } satisfies Record<string, Asset>;
 
 export type AssetKey = keyof typeof assets;
 
-export type GalleryCategory = "training" | "competitions" | "career" | "international";
+export type GalleryCategory = "medals" | "training" | "competitions" | "career" | "international";
 
 export const gallery: { key: AssetKey; category: GalleryCategory }[] = [
+  { key: "robsonGold", category: "medals" },
+  { key: "robsonCoach", category: "medals" },
+  { key: "robsonCelebration", category: "medals" },
+  { key: "rioVictory", category: "medals" },
+  { key: "rioFight", category: "medals" },
+  { key: "rioReferee", category: "medals" },
+  { key: "rioLeap", category: "medals" },
+  { key: "rioArmsRaised", category: "medals" },
+  { key: "rioDecision", category: "medals" },
+  { key: "esquivaLondon", category: "medals" },
+  { key: "coachSportv", category: "medals" },
+  { key: "coachAiba", category: "medals" },
   { key: "ringFlags", category: "training" },
   { key: "panAm", category: "career" },
   { key: "cornerTeam", category: "competitions" },

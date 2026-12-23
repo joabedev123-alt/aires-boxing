@@ -1,174 +1,1083 @@
 {
-"common": {
-  "skip": "Skip to content", "start": "Start training", "startJourney": "Start your boxing journey", "directions": "Get directions", "call": "Call your coach", "callNow": "Call now",
-  "meetCoach": "Meet your coach", "explorePrograms": "Explore boxing programs", "discoverStory": "Discover his story", "viewGallery": "View full gallery", "contactUs": "Contact us", "contactCoach": "Contact your coach",
-  "requestInfo": "Request training information", "askFirst": "Ask about your first class", "menu": "Open menu", "close": "Close", "google": "Open in Google Maps", "apple": "Open in Apple Maps",
-  "copy": "Copy address", "copied": "Address copied", "copyFail": "Could not copy. Please select the address manually.", "sms": "Text your coach", "email": "Send an email",
-  "mapLoad": "Load interactive map", "mapNote": "The map is provided by Google and loads only when you ask for it.", "mapTitle": "Map of the training location in Sandy, Utah",
-  "confirmNote": "Reference address. Please confirm with Coach Claudio before your first visit.", "scroll": "Scroll", "language": "Language", "place": "Sandy, Utah — USA",
-  "phone": "Phone", "emailLabel": "Email", "address": "Address", "venue": "Training location"
-},
-"nav": { "main": "Main navigation", "home": "Home", "about": "About", "training": "Training", "programs": "Boxing programs", "facility": "Training facility", "benefits": "Benefits", "legacy": "Legacy", "gallery": "Gallery", "location": "Location", "partnerships": "Partnerships", "contact": "Contact", "privacy": "Privacy Policy", "coach": "Meet the coach", "career": "Career & legacy", "benefitsFull": "Benefits of boxing" },
-"footer": { "description": "Professional boxing coaching built on experience, discipline and a passion for the sport.", "slogan1": "Train with purpose.", "slogan2": "Fight with confidence.", "explore": "Explore", "information": "Information", "touch": "Get in touch", "rights": "All Rights Reserved." },
-"meta": {
-  "home": { "title": "Boxing Training in Sandy, Utah | Aires Boxing – Coach Claudio Aires", "description": "Discover professional boxing coaching in Sandy, Utah with Coach Claudio Aires. Learn about boxing training, fitness benefits and how to plan your first session." },
-  "about": { "title": "Meet Coach Claudio Aires | Professional Boxing Coach in Utah", "description": "Coach Claudio Aires: 29 years as a boxing athlete and coach, with a Brazilian Olympic boxing coaching background. Now coaching in Sandy, Utah." },
-  "programs": { "title": "Boxing Training Programs in Sandy, Utah | Aires Boxing", "description": "Learn boxing, improve fitness or refine your technique. Talk with Coach Claudio Aires about boxing training in Sandy, Utah." },
-  "benefits": { "title": "Benefits of Boxing Training | Fitness, Discipline & Confidence", "description": "How boxing training can support cardiovascular fitness, coordination, focus and confidence, and how to start responsibly." },
-  "gym": { "title": "Boxing Training Facility in Sandy, Utah | Aires Boxing", "description": "Where to train with Coach Claudio Aires in Sandy, Utah, and how to plan your visit." },
-  "career": { "title": "Career & Legacy | Coach Claudio Aires", "description": "A documentary look at a life in boxing: Brazilian boxing background, international experience and athlete development." },
-  "gallery": { "title": "Boxing Gallery | Aires Boxing", "description": "Training, competitions, career archive and international experience from Coach Claudio Aires." },
-  "location": { "title": "Boxing Training Location in Sandy, UT | Aires Boxing", "description": "Find the Aires Boxing training location in Sandy, Utah. Directions, phone and email for Coach Claudio Aires." },
-  "partnerships": { "title": "Boxing Partnerships | Aires Boxing", "description": "Gyms, sports organizations, coaches, events and brands: propose a collaboration with Coach Claudio Aires." },
-  "contact": { "title": "Contact Coach Claudio Aires | Boxing Training in Sandy, Utah", "description": "Call, text, email or send a message to Coach Claudio Aires about boxing training in Sandy, Utah." },
-  "privacy": { "title": "Privacy Policy | Aires Boxing", "description": "How this website handles the information you send us." }
-},
-"photos": {
-  "ringFlags": { "alt": "Three boxers posing in a boxing ring beneath a row of international flags", "caption": "In the ring between rounds" },
-  "handWraps": { "alt": "A coach wrapping a young boxer's hand before a bout", "caption": "Hand wraps: preparation starts before the bell" },
-  "cornerTeam": { "alt": "Coach and a second team member beside a boxer in a red uniform at a boxing event", "caption": "Fight day with the corner team" },
-  "medalAthlete": { "alt": "A boxer wearing a medal stands beside the coach next to a ring", "caption": "An athlete and coach after competition" },
-  "twoMedalists": { "alt": "The coach with two athletes in Brazilian team jackets holding medals", "caption": "With two athletes of the Brazilian team" },
-  "panAm": { "alt": "Brazilian boxing delegation posing in the ring with medals and the Brazilian flag", "caption": "Brazilian delegation — Pan American Games, Winnipeg, Canada, 1999" },
-  "portrait": { "alt": "Coach Claudio Aires with arms crossed, wearing a Brazil team jacket", "caption": "Coach Claudio Aires in the Brazil team jacket" },
-  "teamReception": { "alt": "The coach with a boxer, both wearing Brazil team jackets", "caption": "With a Brazilian team athlete" },
-  "painting": { "alt": "Painting of a boxer in red gloves standing in a ring", "caption": "Boxing painting from the personal archive" },
-  "korea": { "alt": "The coach shaking hands with a representative in a training hall of the Boxing Association of Korea", "caption": "Sporting exchange with the Boxing Association of Korea" },
-  "eventHandshake": { "alt": "The coach in a Brazil team jacket shaking hands with a guest at a boxing event", "caption": "At an international event" },
-  "eventEvening": { "alt": "The coach and a guest smiling at an evening event", "caption": "Meeting at an international event" },
-  "championships2019": { "alt": "The coach with a guest at a dinner for a 2019 boxing championships", "caption": "Boxing championships event, 2019" },
-  "championshipPress": { "alt": "The coach beside a guest in front of a world boxing championships backdrop", "caption": "At a world boxing championships" }
-},
-"home": {
-  "hero": { "eyebrow": "Professional boxing training — Sandy, Utah", "l1": "Train with", "l2": "purpose.", "l3": "Fight with", "l4": "confidence.", "text": "Discover the power of boxing with Coach Claudio Aires. Build your skills, improve your fitness and train with purpose under the guidance of a professional with 29 years of experience as an athlete and coach.", "line": "Professional Coaching • Boxing Training • Sandy, Utah" },
-  "authority": [ { "big": "29", "unit": "years", "label": "Boxing experience" }, { "big": "Pro", "unit": "", "label": "Coaching & training" }, { "big": "Olympic", "unit": "", "label": "Boxing coaching background" }, { "big": "Sandy", "unit": "UT", "label": "Training location" } ],
-  "coach": { "eyebrow": "01 / Meet your coach", "title": ["Real experience.", "Professional coaching."], "p": ["Claudio Marcio Aires brings 29 years of experience as a boxing athlete and coach, combining technical knowledge, discipline and a lifelong commitment to the sport.", "His background in Brazilian Olympic boxing reflects a professional journey dedicated to athlete development and sporting excellence.", "Whether you are taking your first steps in boxing or looking to refine your technique, Coach Claudio offers a professional approach focused on learning, discipline and personal progress."], "points": ["Professional boxing experience", "Technical knowledge", "Athlete development", "International sporting background"] },
-  "programs": { "eyebrow": "02 / Find your training", "title": ["Every round", "has a purpose."], "text": "Boxing is not just for competitive fighters. Discover training built around your goals, experience and commitment.", "note": "Class formats, levels and schedule are arranged directly with the coach." },
-  "benefits": { "eyebrow": "03 / More than a workout", "title": ["Stronger body.", "Sharper mind."], "text": "Boxing challenges your body, develops your skills and encourages discipline. It is a sport that can support physical fitness, personal confidence and continuous improvement.", "cta": "Discover all the benefits" },
-  "beginners": { "title": ["Every fighter", "started", "somewhere."], "text": "You don't need to be an experienced boxer to take your first step. Discover the fundamentals of the sport and learn about training appropriate to your experience and goals.", "points": ["Learn the fundamentals", "Develop your technique", "Build confidence", "Progress with professional guidance"] },
-  "philosophy": { "eyebrow": "04 / The Aires approach", "title": ["Discipline.", "Technique.", "Respect."], "items": [ { "t": "Discipline", "d": "Consistency and dedication are the foundation of sporting development." }, { "t": "Technique", "d": "Strong fundamentals and professional guidance support technical progress." }, { "t": "Respect", "d": "Boxing is built on sportsmanship, responsibility and respect for the sport." } ] },
-  "facility": { "eyebrow": "05 / Your training destination", "title": ["Where discipline", "meets dedication."], "text": "Discover professional boxing coaching in Sandy, Utah. Get in touch with Coach Claudio Aires to learn about available training opportunities and plan your visit.", "cta": "Explore the training facility" },
-  "legacy": { "eyebrow": "06 / A lifetime in boxing", "title": ["A legacy built", "through sport."], "text": "A professional journey shaped by boxing, discipline and international sporting experience. Discover the story behind Coach Claudio Aires and his commitment to athlete development.", "cta": "Explore the legacy", "timeline": [ { "y": "1999", "t": "Pan American Games, Winnipeg" }, { "y": "2019", "t": "International boxing championships event" }, { "y": "Today", "t": "Coaching in Sandy, Utah" } ] },
-  "gallery": { "eyebrow": "07 / Inside the sport", "title": ["Behind", "every round."] },
-  "location": { "eyebrow": "08 / Boxing training in Sandy, Utah", "title": ["Your next round", "is closer than", "you think."], "text": "Looking for professional boxing training in Sandy, Utah? Connect with Coach Claudio Aires to learn about training opportunities in the Salt Lake Valley.", "nearby": "Convenient to plan from" },
-  "faq": { "eyebrow": "09 / Your questions", "title": ["Ready for", "your first round?"] },
-  "final": { "title": ["Your next round", "starts here."], "text": "Take the first step toward your boxing journey. Connect with Coach Claudio Aires and discover professional boxing training in Sandy, Utah." }
-},
-"focus": [
-  { "t": "Beginner boxing", "d": "Learn the fundamentals of boxing and build a solid technical foundation.", "who": "People with no previous experience or returning after a long break.", "level": "No experience needed", "goals": ["Stance and guard", "Basic punches", "Moving with balance"], "gains": ["Coordination", "Confidence through learning"] },
-  { "t": "Boxing fitness", "d": "An engaging way to develop physical conditioning through boxing.", "who": "Anyone who wants an active routine built around boxing movements.", "level": "Any level", "goals": ["Conditioning", "Consistency", "Rhythm"], "gains": ["Cardiovascular fitness", "Endurance"] },
-  { "t": "Technical training", "d": "Refine your footwork, coordination, defensive movement and boxing technique.", "who": "Practitioners who already know the basics.", "level": "Some experience", "goals": ["Footwork", "Defense", "Timing"], "gains": ["Precision", "Agility"] },
-  { "t": "Athlete development", "d": "Training focused on sporting performance and technical progress.", "who": "Athletes preparing for, or considering, competition.", "level": "Experienced", "goals": ["Performance", "Ring awareness", "Preparation"], "gains": ["Technical progress", "Sporting discipline"] }
-],
-"benefitList": [
-  { "i": "heart-pulse", "t": "Cardiovascular fitness", "d": "Improve physical conditioning through active movement and structured exercise." },
-  { "i": "lightning-charge", "t": "Strength & endurance", "d": "Develop physical strength, stamina and resistance." },
-  { "i": "bullseye", "t": "Focus & discipline", "d": "Practice concentration, consistency and self-control." },
-  { "i": "compass", "t": "Coordination & agility", "d": "Develop timing, movement, balance and coordination." },
-  { "i": "shield-check", "t": "Confidence", "d": "Build confidence through learning and personal progress." },
-  { "i": "check-circle", "t": "Stress management", "d": "Discover an active way to manage everyday tension." }
-],
-"faq": [
-  { "q": "Do I need previous boxing experience?", "a": "No. Beginners can start with the fundamentals of the sport. Tell the coach about your experience and goals so the training can be discussed accordingly." },
-  { "q": "Where are the boxing training sessions located?", "a": "The reference training location is Factum CrossFit, Boxing, Kickboxing & MMA, 8383 South 700 West, Sandy, Utah. Please confirm with the coach before your first visit." },
-  { "q": "Who is Coach Claudio Aires?", "a": "Cláudio Marcio Aires is a Brazilian coach with 29 years of experience as a boxing athlete and coach, with a Brazilian Olympic boxing coaching background." },
-  { "q": "What are the benefits of boxing?", "a": "Boxing training can support cardiovascular fitness, strength, endurance, coordination, focus and confidence. Results vary from person to person." },
-  { "q": "Can boxing help improve my fitness?", "a": "Regular boxing training is an active form of exercise that can contribute to conditioning. If you have a health condition, speak with a medical professional before starting." },
-  { "q": "How can I get started?", "a": "Call, text or email the coach, or send the contact form. Share your goals and arrange your first visit." },
-  { "q": "Are private boxing sessions available?", "a": "Session formats and availability are confirmed directly with the coach. Contact him to ask about one-on-one training." },
-  { "q": "What equipment do I need?", "a": "Ask the coach before your first session which items to bring. Comfortable workout clothes are a sensible starting point." },
-  { "q": "How can I contact the coach?", "a": "Phone or SMS: +1 (801) 970-1398. Email: airesboxe@gmail.com." }
-],
-"about": {
-  "hero": { "eyebrow": "Meet Coach Claudio Aires", "title": ["The experience.", "The discipline.", "The coach."], "text": "Twenty-nine years inside the sport, as an athlete and as a coach." },
-  "bio": { "title": "A professional path", "p": ["Cláudio Marcio Aires is a Brazilian boxing coach working in the United States, where he is known as Coach Claudio Aires.", "His 29 years of experience cover both sides of the ropes: as a boxing athlete and as a coach. AIRES BOXING is the sporting project that carries that work forward."], "facts": [ { "k": "29 years", "v": "As a boxing athlete and coach" }, { "k": "Brazil", "v": "Olympic boxing coaching background" }, { "k": "Utah", "v": "Coaching in Sandy" } ] },
-  "olympic": { "title": "Brazilian Olympic boxing", "p": "Coach Claudio's background includes work as a coach with the Brazilian Olympic Boxing Team, a setting where preparation, technique and responsibility to the athlete come first." },
-  "international": { "title": "International experience", "p": "Boxing has taken this journey beyond Brazil, including a sporting exchange with the Boxing Association of Korea." },
-  "philosophy": { "title": "Coaching philosophy", "p": "Discipline, technique, respect and development: the standards behind each session." },
-  "guidance": { "title": "Why learn with a coach", "p": ["Boxing is a technical sport. Learning stance, movement and defense with professional guidance helps you build good habits from the first day.", "A coach can also adjust the pace to your experience, insist on protective equipment and keep your progression responsible."] },
-  "docTitle": "Moments from the journey",
-  "cta": "Train with experience."
-},
-"programs": {
-  "hero": { "title": ["Every round", "makes you", "stronger."], "text": "Training for different people and different goals." },
-  "intro": { "title": "Start from your goal", "p": "Some people want to learn a new sport. Others want to move more, sharpen technique or compete. The first conversation with the coach is about where you are and where you want to go." },
-  "goals": ["Learn boxing", "Improve fitness", "Develop technique", "Build confidence", "Improve coordination", "Athletic development"],
-  "programsTitle": "Training focus areas",
-  "labels": { "who": "Who it is for", "goals": "Objectives", "level": "Experience level", "gains": "Can help develop" },
-  "method": { "title": "What boxing training works on", "items": [ { "t": "Fundamentals", "d": "Stance, guard and basic punches." }, { "t": "Footwork", "d": "Moving in and out with balance." }, { "t": "Coordination", "d": "Connecting eyes, hands and feet." }, { "t": "Technique", "d": "Clean, controlled execution." }, { "t": "Conditioning", "d": "The stamina to keep your form." }, { "t": "Defensive movement", "d": "Guard, head movement and distance." } ] },
-  "steps": { "title": "How to get started", "items": [ { "t": "Contact the coach", "d": "Call, text, email or use the form." }, { "t": "Discuss your goals", "d": "Tell him about your experience and what you want." }, { "t": "Plan your training", "d": "Agree on format, schedule and what to bring." } ] },
-  "cta": "Find your reason to train."
-},
-"benefits": {
-  "hero": { "title": ["More than", "a sport.", "More than", "a workout."] },
-  "physical": { "title": "Physical benefits", "p": "Boxing combines movement, repetition and intervals of effort.", "items": ["Cardiovascular fitness", "Physical endurance", "Strength", "Agility", "Balance", "Coordination"] },
-  "mental": { "title": "Mental & personal benefits", "p": "Learning a technical sport asks for attention and patience.", "items": ["Focus", "Discipline", "Confidence", "Consistency", "Stress management", "Personal development"] },
-  "sporting": { "title": "Sporting benefits", "p": "Skills specific to boxing, built round after round.", "items": ["Boxing fundamentals", "Technical development", "Footwork", "Timing", "Defensive movement", "Sporting awareness"] },
-  "beginners": { "title": "Boxing for beginners", "p": "People with no experience can get to know the fundamentals of the sport and ask the coach which options suit them. Learning technique does not require competing." },
-  "safety": { "title": "Train responsibly", "p": "Boxing is a contact sport and carries a real risk of injury, including head injury. Speak with a medical professional before starting if you have any health concern.", "items": [ { "t": "Professional guidance", "d": "Learn technique and safety rules from a coach." }, { "t": "Protective equipment", "d": "Use wraps, gloves and the protection your activity requires." }, { "t": "Gradual progression", "d": "Build volume and intensity over time." }, { "t": "Know your limits", "d": "Stop and report pain, dizziness or discomfort." }, { "t": "Responsible environment", "d": "Respect partners, coaches and the rules of the gym." } ] },
-  "faqTitle": "Questions about starting",
-  "faq": [ { "q": "Do I have to spar or compete?", "a": "Tell the coach what you want from boxing. Discuss contact and sparring before you take part in any of it." }, { "q": "Will boxing make me lose weight?", "a": "Boxing is physical exercise, but no result is guaranteed. Body changes depend on many factors, including nutrition and health." }, { "q": "Is there an age limit?", "a": "Age groups served are confirmed directly with the coach." }, { "q": "I am out of shape. Can I begin?", "a": "Talk to a medical professional if in doubt, then tell the coach your starting point so the pace can be discussed." } ],
-  "cta": ["Discover what", "boxing can do", "for you."]
-},
-"gym": {
-  "hero": { "title": ["Built for", "the work."], "text": "The training location for Coach Claudio Aires in Sandy, Utah." },
-  "env": { "title": "The training environment", "p": ["Sessions are referenced at Factum CrossFit, Boxing, Kickboxing & MMA, in Sandy. AIRES BOXING is Coach Claudio's boxing coaching project; the venue is an independent establishment.", "Ask about the space, available equipment and training times before you visit."] },
-  "coaching": { "title": "Professional coaching", "p": "A good space matters; the guidance inside it matters more. Coach Claudio brings 29 years in boxing to the way you learn, practise and progress." },
-  "floor": "From the sport", "floorNote": "Documentary photos from training and competition. They do not necessarily show the Sandy venue.",
-  "visit": { "title": "Plan your visit" },
-  "cta": ["Your training", "starts here."], "plan": "Plan your visit"
-},
-"career": {
-  "hero": { "title": ["A life", "dedicated", "to boxing."], "text": "A documentary record of sport, work and athlete development." },
-  "journey": { "title": "Professional journey", "p": ["Claudio Marcio Aires has spent 29 years in boxing as an athlete and coach.", "His background includes coaching with the Brazilian Olympic Boxing Team. Today he coaches in Utah."] },
-  "archive": { "title": "Historical archive", "p": "Winnipeg, Canada, 1999: the Brazilian boxing delegation at the Pan American Games. The photograph is a team record and does not by itself attribute results to any individual." },
-  "brazil": { "title": "Brazilian boxing background", "p": "Years in the green and yellow, working alongside athletes." },
-  "international": { "title": "International experience", "p": "Exchanges and events with the wider boxing community." },
-  "development": { "title": "Athlete development", "p": "Preparation is built on details: the wraps, the warm-up, the corner and the conversation before the bell." },
-  "timeline": { "title": "Documented moments", "items": [ { "y": "1999", "t": "Pan American Games", "d": "Brazilian delegation in Winnipeg, Canada." }, { "y": "2019", "t": "Boxing championships", "d": "Attendance at an international boxing championships event." } ], "note": "Only dates supported by the archive are listed." },
-  "galleryTitle": "Legacy gallery",
-  "cta": ["Experience.", "Knowledge.", "Dedication."], "ctaButton": "Train with Coach Claudio"
-},
-"galleryPage": { "hero": { "title": ["Behind", "every round."] }, "filters": { "label": "Filter photos", "all": "All", "training": "Training", "competitions": "Competitions", "career": "Career", "international": "International experience" }, "videos": "Video", "videoLabel": "Training video", "cta": ["Be part of", "the next round."], "open": "Enlarge photo", "prev": "Previous photo", "next": "Next photo", "viewer": "Photo viewer" },
-"locationPage": {
-  "hero": { "eyebrow": "Boxing training in Sandy, Utah", "title": ["Find your way", "to the ring."], "text": "Discover where to train with Coach Claudio Aires and plan your visit in Sandy, Utah." },
-  "info": "Location information", "directions": "Directions",
-  "nearby": { "title": "Nearby areas", "p": "Students may reach Sandy from across the Salt Lake Valley. These are neighboring communities, not additional locations." },
-  "before": { "title": "Before your visit", "p": "Ask the coach about:", "items": ["Availability", "Training times", "Training formats", "Equipment to bring", "Your first session"] },
-  "cta": ["Ready to", "step into", "the ring?"]
-},
-"partnershipsPage": {
-  "hero": { "title": ["Building the", "future of boxing."] },
-  "collab": { "title": "Professional collaboration", "p": "AIRES BOXING is open to conversations with people and organizations who want to develop the sport responsibly." },
-  "types": { "title": "Who we would like to hear from", "items": ["Boxing gyms", "Sports organizations", "Coaches", "Sporting events", "Athlete development projects", "Sports brands"] },
-  "background": { "title": "What the coach brings", "p": "29 years as a boxing athlete and coach, a Brazilian Olympic boxing coaching background and international sporting experience." },
-  "formTitle": "Propose a partnership", "submit": "Let's work together"
-},
-"contactPage": {
-  "hero": { "title": ["Take the", "first step."], "text": "Choose the channel that is easiest for you." },
-  "direct": "Direct contact", "formTitle": "Request training information", "find": "Find the training location", "final": ["Your boxing", "journey", "starts here."]
-},
-"form": {
-  "fullName": "Full name", "organization": "Organization", "email": "Email address", "phone": "Phone number", "experience": "Experience level", "goal": "Training goal", "method": "Preferred contact method", "interest": "Partnership interest", "message": "Message",
-  "consent": "I agree to be contacted about my request, as described in the", "choose": "Select an option", "optional": "optional",
-  "experienceOptions": { "none": "No previous experience", "beginner": "Beginner", "intermediate": "Intermediate", "advanced": "Advanced", "competitive": "Competitive athlete" },
-  "goalOptions": { "learn": "Learn boxing", "fitness": "Improve fitness", "technique": "Develop technique", "confidence": "Build confidence", "athletic": "Athletic development", "other": "Other" },
-  "methodOptions": { "phone": "Phone", "sms": "SMS", "email": "Email" },
-  "sending": "Sending…", "success": "Thank you. Your message was sent.", "errorTitle": "Your message was not sent.",
-  "unavailable": "Online messaging is not available right now. Please call, text or email us directly.", "rate": "Too many attempts. Please wait a few minutes or contact us directly.", "failed": "Something went wrong on our side. Please try again or contact us directly.",
-  "errors": { "required": "This field is required.", "email": "Enter a valid email address.", "phone": "Enter a valid phone number.", "long": "This text is too long.", "consent": "Please confirm that we may contact you." }
-},
-"privacyPage": {
-  "title": "Privacy Policy", "updated": "Last updated: December 2026",
-  "sections": [
-    { "h": "What we collect", "p": "Only what you type into our forms: name, email, phone number, organization (partnership form), experience level, training goal, preferred contact method and your message." },
-    { "h": "Why we use it", "p": "To answer your request and arrange contact about boxing training or a partnership." },
-    { "h": "How it is delivered", "p": "Form messages are sent by email to AIRES BOXING through an email delivery provider (Resend). This website does not keep a database of submissions. Your IP address is held briefly in server memory to limit spam." },
-    { "h": "Maps", "p": "The interactive map is loaded from Google only after you press the button to load it. Google may then collect data under its own privacy policy. Links to Google Maps and Apple Maps open those services." },
-    { "h": "Cookies", "p": "The website itself does not set advertising or tracking cookies. A language preference cookie may be set." },
-    { "h": "Your choices", "p": "You may ask us to access, correct or delete the information you sent by writing to airesboxe@gmail.com. Additional rights may apply depending on where you live." }
+  "common": {
+    "skip": "Skip to content",
+    "start": "Start training",
+    "startJourney": "Start your boxing journey",
+    "directions": "Get directions",
+    "call": "Call your coach",
+    "callNow": "Call now",
+    "meetCoach": "Meet your coach",
+    "explorePrograms": "Explore boxing programs",
+    "discoverStory": "Discover his story",
+    "viewGallery": "View full gallery",
+    "contactUs": "Contact us",
+    "contactCoach": "Contact your coach",
+    "requestInfo": "Request training information",
+    "askFirst": "Ask about your first class",
+    "menu": "Open menu",
+    "close": "Close",
+    "google": "Open in Google Maps",
+    "apple": "Open in Apple Maps",
+    "copy": "Copy address",
+    "copied": "Address copied",
+    "copyFail": "Could not copy. Please select the address manually.",
+    "sms": "Text your coach",
+    "email": "Send an email",
+    "mapLoad": "Load interactive map",
+    "mapNote": "The map is provided by Google and loads only when you ask for it.",
+    "mapTitle": "Map of the training location in Sandy, Utah",
+    "confirmNote": "Reference address. Please confirm with Coach Claudio before your first visit.",
+    "scroll": "Scroll",
+    "language": "Language",
+    "place": "Sandy, Utah — USA",
+    "phone": "Phone",
+    "emailLabel": "Email",
+    "address": "Address",
+    "venue": "Training location"
+  },
+  "nav": {
+    "main": "Main navigation",
+    "home": "Home",
+    "about": "About",
+    "training": "Training",
+    "programs": "Boxing programs",
+    "facility": "Training facility",
+    "benefits": "Benefits",
+    "legacy": "Legacy",
+    "gallery": "Gallery",
+    "location": "Location",
+    "partnerships": "Partnerships",
+    "contact": "Contact",
+    "privacy": "Privacy Policy",
+    "coach": "Meet the coach",
+    "career": "Career & legacy",
+    "benefitsFull": "Benefits of boxing"
+  },
+  "footer": {
+    "description": "Professional boxing coaching built on experience, discipline and a passion for the sport.",
+    "slogan1": "Train with purpose.",
+    "slogan2": "Fight with confidence.",
+    "explore": "Explore",
+    "information": "Information",
+    "touch": "Get in touch",
+    "rights": "All Rights Reserved."
+  },
+  "meta": {
+    "home": {
+      "title": "Boxing Training in Sandy, Utah | Aires Boxing – Coach Claudio Aires",
+      "description": "Discover professional boxing coaching in Sandy, Utah with Coach Claudio Aires. Learn about boxing training, fitness benefits and how to plan your first session."
+    },
+    "about": {
+      "title": "Meet Coach Claudio Aires | Professional Boxing Coach in Utah",
+      "description": "Coach Claudio Aires: 29 years as a boxing athlete and coach, with a Brazilian Olympic boxing coaching background. Now coaching in Sandy, Utah."
+    },
+    "programs": {
+      "title": "Boxing Training Programs in Sandy, Utah | Aires Boxing",
+      "description": "Learn boxing, improve fitness or refine your technique. Talk with Coach Claudio Aires about boxing training in Sandy, Utah."
+    },
+    "benefits": {
+      "title": "Benefits of Boxing Training | Fitness, Discipline & Confidence",
+      "description": "How boxing training can support cardiovascular fitness, coordination, focus and confidence, and how to start responsibly."
+    },
+    "gym": {
+      "title": "Boxing Training Facility in Sandy, Utah | Aires Boxing",
+      "description": "Where to train with Coach Claudio Aires in Sandy, Utah, and how to plan your visit."
+    },
+    "career": {
+      "title": "Career & Legacy | Coach Claudio Aires",
+      "description": "A documentary look at a life in boxing: Brazilian boxing background, international experience and athlete development."
+    },
+    "gallery": {
+      "title": "Boxing Gallery | Aires Boxing",
+      "description": "Training, competitions, career archive and international experience from Coach Claudio Aires."
+    },
+    "location": {
+      "title": "Boxing Training Location in Sandy, UT | Aires Boxing",
+      "description": "Find the Aires Boxing training location in Sandy, Utah. Directions, phone and email for Coach Claudio Aires."
+    },
+    "partnerships": {
+      "title": "Boxing Partnerships | Aires Boxing",
+      "description": "Gyms, sports organizations, coaches, events and brands: propose a collaboration with Coach Claudio Aires."
+    },
+    "contact": {
+      "title": "Contact Coach Claudio Aires | Boxing Training in Sandy, Utah",
+      "description": "Call, text, email or send a message to Coach Claudio Aires about boxing training in Sandy, Utah."
+    },
+    "privacy": {
+      "title": "Privacy Policy | Aires Boxing",
+      "description": "How this website handles the information you send us."
+    }
+  },
+  "photos": {
+    "ringFlags": {
+      "alt": "Three boxers posing in a boxing ring beneath a row of international flags",
+      "caption": "In the ring between rounds"
+    },
+    "handWraps": {
+      "alt": "A coach wrapping a young boxer's hand before a bout",
+      "caption": "Hand wraps: preparation starts before the bell"
+    },
+    "cornerTeam": {
+      "alt": "Coach and a second team member beside a boxer in a red uniform at a boxing event",
+      "caption": "Fight day with the corner team"
+    },
+    "medalAthlete": {
+      "alt": "A boxer wearing a medal stands beside the coach next to a ring",
+      "caption": "An athlete and coach after competition"
+    },
+    "twoMedalists": {
+      "alt": "The coach with two athletes in Brazilian team jackets holding medals",
+      "caption": "With two athletes of the Brazilian team"
+    },
+    "panAm": {
+      "alt": "Brazilian boxing delegation posing in the ring with medals and the Brazilian flag",
+      "caption": "Brazilian delegation — Pan American Games, Winnipeg, Canada, 1999"
+    },
+    "portrait": {
+      "alt": "Coach Claudio Aires with arms crossed, wearing a Brazil team jacket",
+      "caption": "Coach Claudio Aires in the Brazil team jacket"
+    },
+    "teamReception": {
+      "alt": "The coach with a boxer, both wearing Brazil team jackets",
+      "caption": "With a Brazilian team athlete"
+    },
+    "painting": {
+      "alt": "Painting of a boxer in red gloves standing in a ring",
+      "caption": "Boxing painting from the personal archive"
+    },
+    "korea": {
+      "alt": "The coach shaking hands with a representative in a training hall of the Boxing Association of Korea",
+      "caption": "Sporting exchange with the Boxing Association of Korea"
+    },
+    "eventHandshake": {
+      "alt": "The coach in a Brazil team jacket shaking hands with a guest at a boxing event",
+      "caption": "At an international event"
+    },
+    "eventEvening": {
+      "alt": "The coach and a guest smiling at an evening event",
+      "caption": "Meeting at an international event"
+    },
+    "championships2019": {
+      "alt": "The coach with a guest at a dinner for a 2019 boxing championships",
+      "caption": "Boxing championships event, 2019"
+    },
+    "championshipPress": {
+      "alt": "The coach beside a guest in front of a world boxing championships backdrop",
+      "caption": "At a world boxing championships"
+    },
+    "robsonGold": {
+      "alt": "Robson Conceição smiling and holding the Olympic gold medal",
+      "caption": "Robson Conceição — Olympic gold, Rio 2016"
+    },
+    "robsonCoach": {
+      "alt": "Coach Claudio Aires and Robson Conceição holding the gold medal",
+      "caption": "With Robson Conceição and the Olympic gold, Rio 2016"
+    },
+    "robsonCelebration": {
+      "alt": "Coach Claudio Aires beside Robson Conceição and another man, celebrating with the gold medal",
+      "caption": "Celebrating the gold, Rio 2016"
+    },
+    "rioVictory": {
+      "alt": "Robson Conceição leaping as the referee raises his arm in the ring",
+      "caption": "Victory announced, Rio 2016"
+    },
+    "rioFight": {
+      "alt": "Two boxers exchanging punches at close range in an Olympic ring",
+      "caption": "Robson Conceição in action, Rio 2016"
+    },
+    "rioReferee": {
+      "alt": "The referee speaking with both boxers in the ring",
+      "caption": "In the Olympic ring, Rio 2016"
+    },
+    "rioLeap": {
+      "alt": "Robson Conceição jumping in celebration in the ring",
+      "caption": "Celebration in the ring, Rio 2016"
+    },
+    "rioArmsRaised": {
+      "alt": "Robson Conceição with both arms raised in the ring",
+      "caption": "Arms raised, Rio 2016"
+    },
+    "rioDecision": {
+      "alt": "The referee raising Robson Conceição's arm after a bout",
+      "caption": "A win on the way to gold, Rio 2016"
+    },
+    "esquivaLondon": {
+      "alt": "Esquiva Falcão holding the Olympic silver medal",
+      "caption": "Esquiva Falcão — Olympic silver, London 2012"
+    },
+    "coachSportv": {
+      "alt": "Television interview with a caption naming Claudio Ayres as coach of the Brazilian national boxing team",
+      "caption": "SporTV interview: coach of the Brazilian national boxing team"
+    },
+    "coachAiba": {
+      "alt": "The coach in a Brazil shirt beside the International Boxing Association sign",
+      "caption": "At the International Boxing Association (AIBA)"
+    }
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Professional boxing training — Sandy, Utah",
+      "l1": "Train with",
+      "l2": "purpose.",
+      "l3": "Fight with",
+      "l4": "confidence.",
+      "text": "Discover the power of boxing with Coach Claudio Aires. Build your skills, improve your fitness and train with purpose under the guidance of a professional with 29 years of experience as an athlete and coach.",
+      "line": "Professional Coaching • Boxing Training • Sandy, Utah"
+    },
+    "authority": [
+      {
+        "big": "29",
+        "unit": "years",
+        "label": "Boxing experience"
+      },
+      {
+        "big": "Pro",
+        "unit": "",
+        "label": "Coaching & training"
+      },
+      {
+        "big": "Olympic",
+        "unit": "",
+        "label": "Boxing coaching background"
+      },
+      {
+        "big": "Sandy",
+        "unit": "UT",
+        "label": "Training location"
+      }
+    ],
+    "coach": {
+      "eyebrow": "01 / Meet your coach",
+      "title": [
+        "Real experience.",
+        "Professional coaching."
+      ],
+      "p": [
+        "Claudio Marcio Aires brings 29 years of experience as a boxing athlete and coach, combining technical knowledge, discipline and a lifelong commitment to the sport.",
+        "His background in Brazilian Olympic boxing reflects a professional journey dedicated to athlete development and sporting excellence.",
+        "Whether you are taking your first steps in boxing or looking to refine your technique, Coach Claudio offers a professional approach focused on learning, discipline and personal progress."
+      ],
+      "points": [
+        "Professional boxing experience",
+        "Technical knowledge",
+        "Athlete development",
+        "International sporting background"
+      ]
+    },
+    "programs": {
+      "eyebrow": "02 / Find your training",
+      "title": [
+        "Every round",
+        "has a purpose."
+      ],
+      "text": "Boxing is not just for competitive fighters. Discover training built around your goals, experience and commitment.",
+      "note": "Class formats, levels and schedule are arranged directly with the coach."
+    },
+    "benefits": {
+      "eyebrow": "03 / More than a workout",
+      "title": [
+        "Stronger body.",
+        "Sharper mind."
+      ],
+      "text": "Boxing challenges your body, develops your skills and encourages discipline. It is a sport that can support physical fitness, personal confidence and continuous improvement.",
+      "cta": "Discover all the benefits"
+    },
+    "beginners": {
+      "title": [
+        "Every fighter",
+        "started",
+        "somewhere."
+      ],
+      "text": "You don't need to be an experienced boxer to take your first step. Discover the fundamentals of the sport and learn about training appropriate to your experience and goals.",
+      "points": [
+        "Learn the fundamentals",
+        "Develop your technique",
+        "Build confidence",
+        "Progress with professional guidance"
+      ]
+    },
+    "philosophy": {
+      "eyebrow": "04 / The Aires approach",
+      "title": [
+        "Discipline.",
+        "Technique.",
+        "Respect."
+      ],
+      "items": [
+        {
+          "t": "Discipline",
+          "d": "Consistency and dedication are the foundation of sporting development."
+        },
+        {
+          "t": "Technique",
+          "d": "Strong fundamentals and professional guidance support technical progress."
+        },
+        {
+          "t": "Respect",
+          "d": "Boxing is built on sportsmanship, responsibility and respect for the sport."
+        }
+      ]
+    },
+    "facility": {
+      "eyebrow": "05 / Your training destination",
+      "title": [
+        "Where discipline",
+        "meets dedication."
+      ],
+      "text": "Discover professional boxing coaching in Sandy, Utah. Get in touch with Coach Claudio Aires to learn about available training opportunities and plan your visit.",
+      "cta": "Explore the training facility"
+    },
+    "legacy": {
+      "eyebrow": "06 / A lifetime in boxing",
+      "title": [
+        "A legacy built",
+        "through sport."
+      ],
+      "text": "Olympic gold with Robson Conceição in Rio, three medals at London 2012 and a Youth Olympic title in Singapore. Discover the story behind Coach Claudio Aires.",
+      "cta": "Explore the legacy",
+      "timeline": [
+        {
+          "y": "2010",
+          "t": "Youth Olympic gold, Singapore"
+        },
+        {
+          "y": "2012",
+          "t": "Three medals, London"
+        },
+        {
+          "y": "2016",
+          "t": "Olympic gold, Rio de Janeiro"
+        }
+      ]
+    },
+    "gallery": {
+      "eyebrow": "07 / Inside the sport",
+      "title": [
+        "Behind",
+        "every round."
+      ]
+    },
+    "location": {
+      "eyebrow": "08 / Boxing training in Sandy, Utah",
+      "title": [
+        "Your next round",
+        "is closer than",
+        "you think."
+      ],
+      "text": "Looking for professional boxing training in Sandy, Utah? Connect with Coach Claudio Aires to learn about training opportunities in the Salt Lake Valley.",
+      "nearby": "Convenient to plan from"
+    },
+    "faq": {
+      "eyebrow": "09 / Your questions",
+      "title": [
+        "Ready for",
+        "your first round?"
+      ]
+    },
+    "final": {
+      "title": [
+        "Your next round",
+        "starts here."
+      ],
+      "text": "Take the first step toward your boxing journey. Connect with Coach Claudio Aires and discover professional boxing training in Sandy, Utah."
+    }
+  },
+  "focus": [
+    {
+      "t": "Beginner boxing",
+      "d": "Learn the fundamentals of boxing and build a solid technical foundation.",
+      "who": "People with no previous experience or returning after a long break.",
+      "level": "No experience needed",
+      "goals": [
+        "Stance and guard",
+        "Basic punches",
+        "Moving with balance"
+      ],
+      "gains": [
+        "Coordination",
+        "Confidence through learning"
+      ]
+    },
+    {
+      "t": "Boxing fitness",
+      "d": "An engaging way to develop physical conditioning through boxing.",
+      "who": "Anyone who wants an active routine built around boxing movements.",
+      "level": "Any level",
+      "goals": [
+        "Conditioning",
+        "Consistency",
+        "Rhythm"
+      ],
+      "gains": [
+        "Cardiovascular fitness",
+        "Endurance"
+      ]
+    },
+    {
+      "t": "Technical training",
+      "d": "Refine your footwork, coordination, defensive movement and boxing technique.",
+      "who": "Practitioners who already know the basics.",
+      "level": "Some experience",
+      "goals": [
+        "Footwork",
+        "Defense",
+        "Timing"
+      ],
+      "gains": [
+        "Precision",
+        "Agility"
+      ]
+    },
+    {
+      "t": "Athlete development",
+      "d": "Training focused on sporting performance and technical progress.",
+      "who": "Athletes preparing for, or considering, competition.",
+      "level": "Experienced",
+      "goals": [
+        "Performance",
+        "Ring awareness",
+        "Preparation"
+      ],
+      "gains": [
+        "Technical progress",
+        "Sporting discipline"
+      ]
+    }
   ],
-  "analytics": { "h": "Analytics", "p": "This website uses Google Tag Manager to measure visits and actions such as calls or direction clicks. No form contents are sent in those events." }
-},
-"notFound": { "title": "Out of the ring", "text": "The page you are looking for does not exist.", "cta": "Back to home" }
+  "benefitList": [
+    {
+      "i": "heart-pulse",
+      "t": "Cardiovascular fitness",
+      "d": "Improve physical conditioning through active movement and structured exercise."
+    },
+    {
+      "i": "lightning-charge",
+      "t": "Strength & endurance",
+      "d": "Develop physical strength, stamina and resistance."
+    },
+    {
+      "i": "bullseye",
+      "t": "Focus & discipline",
+      "d": "Practice concentration, consistency and self-control."
+    },
+    {
+      "i": "compass",
+      "t": "Coordination & agility",
+      "d": "Develop timing, movement, balance and coordination."
+    },
+    {
+      "i": "shield-check",
+      "t": "Confidence",
+      "d": "Build confidence through learning and personal progress."
+    },
+    {
+      "i": "check-circle",
+      "t": "Stress management",
+      "d": "Discover an active way to manage everyday tension."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Do I need previous boxing experience?",
+      "a": "No. Beginners can start with the fundamentals of the sport. Tell the coach about your experience and goals so the training can be discussed accordingly."
+    },
+    {
+      "q": "Where are the boxing training sessions located?",
+      "a": "The reference training location is Factum CrossFit, Boxing, Kickboxing & MMA, 8383 South 700 West, Sandy, Utah. Please confirm with the coach before your first visit."
+    },
+    {
+      "q": "Who is Coach Claudio Aires?",
+      "a": "Cláudio Marcio Aires is a Brazilian coach with 29 years of experience as a boxing athlete and coach, with a Brazilian Olympic boxing coaching background."
+    },
+    {
+      "q": "What are the benefits of boxing?",
+      "a": "Boxing training can support cardiovascular fitness, strength, endurance, coordination, focus and confidence. Results vary from person to person."
+    },
+    {
+      "q": "Can boxing help improve my fitness?",
+      "a": "Regular boxing training is an active form of exercise that can contribute to conditioning. If you have a health condition, speak with a medical professional before starting."
+    },
+    {
+      "q": "How can I get started?",
+      "a": "Call, text or email the coach, or send the contact form. Share your goals and arrange your first visit."
+    },
+    {
+      "q": "Are private boxing sessions available?",
+      "a": "Session formats and availability are confirmed directly with the coach. Contact him to ask about one-on-one training."
+    },
+    {
+      "q": "What equipment do I need?",
+      "a": "Ask the coach before your first session which items to bring. Comfortable workout clothes are a sensible starting point."
+    },
+    {
+      "q": "How can I contact the coach?",
+      "a": "Phone or SMS: +1 (801) 970-1398. Email: airesboxe@gmail.com."
+    }
+  ],
+  "about": {
+    "hero": {
+      "eyebrow": "Meet Coach Claudio Aires",
+      "title": [
+        "The experience.",
+        "The discipline.",
+        "The coach."
+      ],
+      "text": "Twenty-nine years inside the sport, as an athlete and as a coach."
+    },
+    "bio": {
+      "title": "A professional path",
+      "p": [
+        "Cláudio Marcio Aires is a Brazilian boxing coach working in the United States, where he is known as Coach Claudio Aires.",
+        "His 29 years of experience cover both sides of the ropes: as a boxing athlete and as a coach. AIRES BOXING is the sporting project that carries that work forward."
+      ],
+      "facts": [
+        {
+          "k": "29 years",
+          "v": "As a boxing athlete and coach"
+        },
+        {
+          "k": "Brazil",
+          "v": "Olympic boxing coaching background"
+        },
+        {
+          "k": "Utah",
+          "v": "Coaching in Sandy"
+        }
+      ]
+    },
+    "olympic": {
+      "title": "Brazilian Olympic boxing",
+      "p": "As a coach with the Brazilian Olympic Boxing Team, Claudio Aires was part of the Rio 2016 gold with Robson Conceição, the three London 2012 medals and the Youth Olympic title of David Lourenço in Singapore."
+    },
+    "international": {
+      "title": "International experience",
+      "p": "Boxing has taken this journey beyond Brazil, including a sporting exchange with the Boxing Association of Korea."
+    },
+    "philosophy": {
+      "title": "Coaching philosophy",
+      "p": "Discipline, technique, respect and development: the standards behind each session."
+    },
+    "guidance": {
+      "title": "Why learn with a coach",
+      "p": [
+        "Boxing is a technical sport. Learning stance, movement and defense with professional guidance helps you build good habits from the first day.",
+        "A coach can also adjust the pace to your experience, insist on protective equipment and keep your progression responsible."
+      ]
+    },
+    "docTitle": "Moments from the journey",
+    "cta": "Train with experience."
+  },
+  "programs": {
+    "hero": {
+      "title": [
+        "Every round",
+        "makes you",
+        "stronger."
+      ],
+      "text": "Training for different people and different goals."
+    },
+    "intro": {
+      "title": "Start from your goal",
+      "p": "Some people want to learn a new sport. Others want to move more, sharpen technique or compete. The first conversation with the coach is about where you are and where you want to go."
+    },
+    "goals": [
+      "Learn boxing",
+      "Improve fitness",
+      "Develop technique",
+      "Build confidence",
+      "Improve coordination",
+      "Athletic development"
+    ],
+    "programsTitle": "Training focus areas",
+    "labels": {
+      "who": "Who it is for",
+      "goals": "Objectives",
+      "level": "Experience level",
+      "gains": "Can help develop"
+    },
+    "method": {
+      "title": "What boxing training works on",
+      "items": [
+        {
+          "t": "Fundamentals",
+          "d": "Stance, guard and basic punches."
+        },
+        {
+          "t": "Footwork",
+          "d": "Moving in and out with balance."
+        },
+        {
+          "t": "Coordination",
+          "d": "Connecting eyes, hands and feet."
+        },
+        {
+          "t": "Technique",
+          "d": "Clean, controlled execution."
+        },
+        {
+          "t": "Conditioning",
+          "d": "The stamina to keep your form."
+        },
+        {
+          "t": "Defensive movement",
+          "d": "Guard, head movement and distance."
+        }
+      ]
+    },
+    "steps": {
+      "title": "How to get started",
+      "items": [
+        {
+          "t": "Contact the coach",
+          "d": "Call, text, email or use the form."
+        },
+        {
+          "t": "Discuss your goals",
+          "d": "Tell him about your experience and what you want."
+        },
+        {
+          "t": "Plan your training",
+          "d": "Agree on format, schedule and what to bring."
+        }
+      ]
+    },
+    "cta": "Find your reason to train."
+  },
+  "benefits": {
+    "hero": {
+      "title": [
+        "More than",
+        "a sport.",
+        "More than",
+        "a workout."
+      ]
+    },
+    "physical": {
+      "title": "Physical benefits",
+      "p": "Boxing combines movement, repetition and intervals of effort.",
+      "items": [
+        "Cardiovascular fitness",
+        "Physical endurance",
+        "Strength",
+        "Agility",
+        "Balance",
+        "Coordination"
+      ]
+    },
+    "mental": {
+      "title": "Mental & personal benefits",
+      "p": "Learning a technical sport asks for attention and patience.",
+      "items": [
+        "Focus",
+        "Discipline",
+        "Confidence",
+        "Consistency",
+        "Stress management",
+        "Personal development"
+      ]
+    },
+    "sporting": {
+      "title": "Sporting benefits",
+      "p": "Skills specific to boxing, built round after round.",
+      "items": [
+        "Boxing fundamentals",
+        "Technical development",
+        "Footwork",
+        "Timing",
+        "Defensive movement",
+        "Sporting awareness"
+      ]
+    },
+    "beginners": {
+      "title": "Boxing for beginners",
+      "p": "People with no experience can get to know the fundamentals of the sport and ask the coach which options suit them. Learning technique does not require competing."
+    },
+    "safety": {
+      "title": "Train responsibly",
+      "p": "Boxing is a contact sport and carries a real risk of injury, including head injury. Speak with a medical professional before starting if you have any health concern.",
+      "items": [
+        {
+          "t": "Professional guidance",
+          "d": "Learn technique and safety rules from a coach."
+        },
+        {
+          "t": "Protective equipment",
+          "d": "Use wraps, gloves and the protection your activity requires."
+        },
+        {
+          "t": "Gradual progression",
+          "d": "Build volume and intensity over time."
+        },
+        {
+          "t": "Know your limits",
+          "d": "Stop and report pain, dizziness or discomfort."
+        },
+        {
+          "t": "Responsible environment",
+          "d": "Respect partners, coaches and the rules of the gym."
+        }
+      ]
+    },
+    "faqTitle": "Questions about starting",
+    "faq": [
+      {
+        "q": "Do I have to spar or compete?",
+        "a": "Tell the coach what you want from boxing. Discuss contact and sparring before you take part in any of it."
+      },
+      {
+        "q": "Will boxing make me lose weight?",
+        "a": "Boxing is physical exercise, but no result is guaranteed. Body changes depend on many factors, including nutrition and health."
+      },
+      {
+        "q": "Is there an age limit?",
+        "a": "Age groups served are confirmed directly with the coach."
+      },
+      {
+        "q": "I am out of shape. Can I begin?",
+        "a": "Talk to a medical professional if in doubt, then tell the coach your starting point so the pace can be discussed."
+      }
+    ],
+    "cta": [
+      "Discover what",
+      "boxing can do",
+      "for you."
+    ]
+  },
+  "gym": {
+    "hero": {
+      "title": [
+        "Built for",
+        "the work."
+      ],
+      "text": "The training location for Coach Claudio Aires in Sandy, Utah."
+    },
+    "env": {
+      "title": "The training environment",
+      "p": [
+        "Sessions are referenced at Factum CrossFit, Boxing, Kickboxing & MMA, in Sandy. AIRES BOXING is Coach Claudio's boxing coaching project; the venue is an independent establishment.",
+        "Ask about the space, available equipment and training times before you visit."
+      ]
+    },
+    "coaching": {
+      "title": "Professional coaching",
+      "p": "A good space matters; the guidance inside it matters more. Coach Claudio brings 29 years in boxing to the way you learn, practise and progress."
+    },
+    "floor": "From the sport",
+    "floorNote": "Documentary photos from training and competition. They do not necessarily show the Sandy venue.",
+    "visit": {
+      "title": "Plan your visit"
+    },
+    "cta": [
+      "Your training",
+      "starts here."
+    ],
+    "plan": "Plan your visit"
+  },
+  "career": {
+    "hero": {
+      "title": [
+        "A life",
+        "dedicated",
+        "to boxing."
+      ],
+      "text": "A documentary record of sport, work and athlete development."
+    },
+    "journey": {
+      "title": "Professional journey",
+      "p": [
+        "Claudio Marcio Aires has spent 29 years in boxing as an athlete and coach.",
+        "His background includes coaching with the Brazilian Olympic Boxing Team. Today he coaches in Utah."
+      ]
+    },
+    "archive": {
+      "title": "Historical archive",
+      "p": "Winnipeg, Canada, 1999: the Brazilian boxing delegation at the Pan American Games. The photograph is a team record and does not by itself attribute results to any individual."
+    },
+    "brazil": {
+      "title": "Brazilian boxing background",
+      "p": "Years in the green and yellow, working alongside athletes."
+    },
+    "international": {
+      "title": "International experience",
+      "p": "Exchanges and events with the wider boxing community."
+    },
+    "development": {
+      "title": "Athlete development",
+      "p": "Preparation is built on details: the wraps, the warm-up, the corner and the conversation before the bell."
+    },
+    "timeline": {
+      "title": "Documented moments",
+      "items": [
+        {
+          "y": "1999",
+          "t": "Pan American Games",
+          "d": "Brazilian delegation in Winnipeg, Canada."
+        },
+        {
+          "y": "2010",
+          "t": "Youth Olympic Games",
+          "d": "Gold with David Lourenço in Singapore."
+        },
+        {
+          "y": "2012",
+          "t": "London Olympic Games",
+          "d": "One silver and two bronze medals."
+        },
+        {
+          "y": "2016",
+          "t": "Rio de Janeiro Olympic Games",
+          "d": "Gold with Robson Conceição."
+        },
+        {
+          "y": "2019",
+          "t": "Boxing championships",
+          "d": "Attendance at an international boxing championships event."
+        }
+      ],
+      "note": "Only dates supported by the archive are listed."
+    },
+    "galleryTitle": "Legacy gallery",
+    "cta": [
+      "Experience.",
+      "Knowledge.",
+      "Dedication."
+    ],
+    "ctaButton": "Train with Coach Claudio",
+    "medals": {
+      "eyebrow": "Olympic record",
+      "title": [
+        "Medals that",
+        "made history."
+      ],
+      "story": [
+        "I became an Olympic champion with Robson Conceição at the Rio de Janeiro Olympic Games.",
+        "I was also an Olympic champion at the first Youth Olympic Games, in Singapore, with David Lourenço.",
+        "At the London 2012 Olympics we won three Olympic medals. With Adriana Araújo came a bronze: the first Olympic boxing medal won by a Brazilian woman, at the Games that introduced women's boxing. Also in London, the Falcão brothers brought two more: one bronze and one silver."
+      ],
+      "by": "Coach Claudio Aires",
+      "list": [
+        {
+          "y": "2016",
+          "place": "Rio de Janeiro",
+          "medal": "Gold",
+          "name": "Robson Conceição"
+        },
+        {
+          "y": "2012",
+          "place": "London",
+          "medal": "Silver",
+          "name": "Esquiva Falcão"
+        },
+        {
+          "y": "2012",
+          "place": "London",
+          "medal": "Bronze",
+          "name": "Yamaguchi Falcão"
+        },
+        {
+          "y": "2012",
+          "place": "London",
+          "medal": "Bronze",
+          "name": "Adriana Araújo"
+        },
+        {
+          "y": "2010",
+          "place": "Singapore — Youth Olympics",
+          "medal": "Gold",
+          "name": "David Lourenço"
+        }
+      ]
+    }
+  },
+  "galleryPage": {
+    "hero": {
+      "title": [
+        "Behind",
+        "every round."
+      ]
+    },
+    "filters": {
+      "label": "Filter photos",
+      "all": "All",
+      "training": "Training",
+      "competitions": "Competitions",
+      "career": "Career",
+      "international": "International experience",
+      "medals": "Olympic medals"
+    },
+    "videos": "Video",
+    "videoLabel": "Training video",
+    "cta": [
+      "Be part of",
+      "the next round."
+    ],
+    "open": "Enlarge photo",
+    "prev": "Previous photo",
+    "next": "Next photo",
+    "viewer": "Photo viewer"
+  },
+  "locationPage": {
+    "hero": {
+      "eyebrow": "Boxing training in Sandy, Utah",
+      "title": [
+        "Find your way",
+        "to the ring."
+      ],
+      "text": "Discover where to train with Coach Claudio Aires and plan your visit in Sandy, Utah."
+    },
+    "info": "Location information",
+    "directions": "Directions",
+    "nearby": {
+      "title": "Nearby areas",
+      "p": "Students may reach Sandy from across the Salt Lake Valley. These are neighboring communities, not additional locations."
+    },
+    "before": {
+      "title": "Before your visit",
+      "p": "Ask the coach about:",
+      "items": [
+        "Availability",
+        "Training times",
+        "Training formats",
+        "Equipment to bring",
+        "Your first session"
+      ]
+    },
+    "cta": [
+      "Ready to",
+      "step into",
+      "the ring?"
+    ]
+  },
+  "partnershipsPage": {
+    "hero": {
+      "title": [
+        "Building the",
+        "future of boxing."
+      ]
+    },
+    "collab": {
+      "title": "Professional collaboration",
+      "p": "AIRES BOXING is open to conversations with people and organizations who want to develop the sport responsibly."
+    },
+    "types": {
+      "title": "Who we would like to hear from",
+      "items": [
+        "Boxing gyms",
+        "Sports organizations",
+        "Coaches",
+        "Sporting events",
+        "Athlete development projects",
+        "Sports brands"
+      ]
+    },
+    "background": {
+      "title": "What the coach brings",
+      "p": "29 years as a boxing athlete and coach, a Brazilian Olympic boxing coaching background and international sporting experience."
+    },
+    "formTitle": "Propose a partnership",
+    "submit": "Let's work together"
+  },
+  "contactPage": {
+    "hero": {
+      "title": [
+        "Take the",
+        "first step."
+      ],
+      "text": "Choose the channel that is easiest for you."
+    },
+    "direct": "Direct contact",
+    "formTitle": "Request training information",
+    "find": "Find the training location",
+    "final": [
+      "Your boxing",
+      "journey",
+      "starts here."
+    ]
+  },
+  "form": {
+    "fullName": "Full name",
+    "organization": "Organization",
+    "email": "Email address",
+    "phone": "Phone number",
+    "experience": "Experience level",
+    "goal": "Training goal",
+    "method": "Preferred contact method",
+    "interest": "Partnership interest",
+    "message": "Message",
+    "consent": "I agree to be contacted about my request, as described in the",
+    "choose": "Select an option",
+    "optional": "optional",
+    "experienceOptions": {
+      "none": "No previous experience",
+      "beginner": "Beginner",
+      "intermediate": "Intermediate",
+      "advanced": "Advanced",
+      "competitive": "Competitive athlete"
+    },
+    "goalOptions": {
+      "learn": "Learn boxing",
+      "fitness": "Improve fitness",
+      "technique": "Develop technique",
+      "confidence": "Build confidence",
+      "athletic": "Athletic development",
+      "other": "Other"
+    },
+    "methodOptions": {
+      "phone": "Phone",
+      "sms": "SMS",
+      "email": "Email"
+    },
+    "sending": "Sending…",
+    "success": "Thank you. Your message was sent.",
+    "errorTitle": "Your message was not sent.",
+    "unavailable": "Online messaging is not available right now. Please call, text or email us directly.",
+    "rate": "Too many attempts. Please wait a few minutes or contact us directly.",
+    "failed": "Something went wrong on our side. Please try again or contact us directly.",
+    "errors": {
+      "required": "This field is required.",
+      "email": "Enter a valid email address.",
+      "phone": "Enter a valid phone number.",
+      "long": "This text is too long.",
+      "consent": "Please confirm that we may contact you."
+    }
+  },
+  "privacyPage": {
+    "title": "Privacy Policy",
+    "updated": "Last updated: December 2026",
+    "sections": [
+      {
+        "h": "What we collect",
+        "p": "Only what you type into our forms: name, email, phone number, organization (partnership form), experience level, training goal, preferred contact method and your message."
+      },
+      {
+        "h": "Why we use it",
+        "p": "To answer your request and arrange contact about boxing training or a partnership."
+      },
+      {
+        "h": "How it is delivered",
+        "p": "Form messages are sent by email to AIRES BOXING through an email delivery provider (Resend). This website does not keep a database of submissions. Your IP address is held briefly in server memory to limit spam."
+      },
+      {
+        "h": "Maps",
+        "p": "The interactive map is loaded from Google only after you press the button to load it. Google may then collect data under its own privacy policy. Links to Google Maps and Apple Maps open those services."
+      },
+      {
+        "h": "Cookies",
+        "p": "The website itself does not set advertising or tracking cookies. A language preference cookie may be set."
+      },
+      {
+        "h": "Your choices",
+        "p": "You may ask us to access, correct or delete the information you sent by writing to airesboxe@gmail.com. Additional rights may apply depending on where you live."
+      }
+    ],
+    "analytics": {
+      "h": "Analytics",
+      "p": "This website uses Google Tag Manager to measure visits and actions such as calls or direction clicks. No form contents are sent in those events."
+    }
+  },
+  "notFound": {
+    "title": "Out of the ring",
+    "text": "The page you are looking for does not exist.",
+    "cta": "Back to home"
+  }
 }
