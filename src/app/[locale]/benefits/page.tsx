@@ -44,7 +44,7 @@ export default function Benefits({ params }: PageProps<"/[locale]/benefits">) {
         <div className="wrap">
           <h2 className="h-section max-w-3xl">{t("mental.title")}</h2>
           <p className="lead muted mt-5 max-w-xl">{t("mental.p")}</p>
-          <p className="mt-14 flex flex-wrap gap-x-10 gap-y-3 font-display text-[clamp(2.5rem,6vw,5.5rem)] font-black uppercase leading-none">
+          <p className="mt-14 flex flex-wrap gap-x-10 gap-y-3 font-display text-[clamp(2rem,10vw,2.5rem)] sm:text-[clamp(2.5rem,6vw,5.5rem)] font-black uppercase leading-none">
             {list<string[]>("benefits.mental.items").map((item, i) => <span key={item} className={i % 2 ? "text-orange" : ""}>{item}</span>)}
           </p>
         </div>

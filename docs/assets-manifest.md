@@ -17,7 +17,8 @@ Originais em `imagens/` (nome: `WhatsApp Image 2026-12-22 at 13.58.<id>.jpeg`). 
 | 08 | Captura de tela em campeonato mundial | international/championship-press | recorte da interface | Home, Career, Gallery |
 | 08 (1) | Treinador e dois atletas com medalhas | competition/two-medalists | redimensionado | Home, About, Career, Gallery |
 | 08 (2) | Treinador e atleta brasileira (captura de tela) | career/team-reception | recorte da interface | Home, About, Career, Gallery |
-| 08 (3) | Retrato com jaqueta do Brasil | coach/portrait | redimensionado | Home, About, Career, Gallery |
+| 08 (3) | Retrato com jaqueta do Brasil | coach/portrait | redimensionado | About, Career, Gallery |
+| foto principal hero | Coach Claudio no Mundial de Ecaterimburgo (confirmar autorização do fotógrafo) | coach/worlds-ekaterinburg | recorte (sem o texto sobreposto e a faixa branca) | Home |
 | 08 (4) | Associação de Boxe da Coreia | international/korea | redimensionado | Home, About, Career, Partnerships, Gallery |
 | 08 (5) | Logo "Aires Boxe" com anéis olímpicos | **não publicado** | — | ver content-confirmation.md |
 | vídeo .mp4 (97 s) | Filmagem de TV: transmissão SporTV, Lima 2019 | **não publicado** | — | depende de direitos da emissora |

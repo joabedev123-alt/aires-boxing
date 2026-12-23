@@ -41,10 +41,13 @@ const jobs = [
   { file: "19.16.34", out: "medals/robson-gold" },
 ];
 
-for (const { id, file: medalFile, out, crop, tone } of jobs) {
+// Foto do treinador na Home (recorte remove o texto sobreposto e a faixa branca)
+jobs.push({ path: join(root, "foto principal hero.jpeg"), out: "coach/worlds-ekaterinburg", crop: [310, 185, 680, 850] });
+
+for (const { id, file: medalFile, path, out, crop, tone } of jobs) {
   const file = `public/images/${out}.jpg`;
   mkdirSync(dirname(file), { recursive: true });
-  let img = sharp(medalFile ? medal(medalFile) : src(id)).rotate();
+  let img = sharp(path ?? (medalFile ? medal(medalFile) : src(id))).rotate();
   if (crop) img = img.extract({ left: crop[0], top: crop[1], width: crop[2], height: crop[3] });
   if (tone) img = img.grayscale().linear(1.05, -4); // neutraliza a iluminação magenta do evento
   const info = await img

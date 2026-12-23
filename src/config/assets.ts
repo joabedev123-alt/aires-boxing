@@ -8,6 +8,7 @@ export const assets = {
   medalAthlete: a("competition/medal-athlete", 958, 675, "50% 30%"),
   twoMedalists: a("competition/two-medalists", 1529, 1051, "50% 30%"),
   panAm: a("career/pan-am-1999", 1149, 748, "50% 50%"),
+  coachWorlds: a("coach/worlds-ekaterinburg", 680, 850, "55% 30%"),
   portrait: a("coach/portrait", 531, 531, "50% 25%"),
   teamReception: a("career/team-reception", 946, 1256, "50% 35%"),
   painting: a("career/painting", 1140, 1490, "50% 20%"),

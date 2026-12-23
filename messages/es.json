@@ -109,6 +109,7 @@
     }
   },
   "photos": {
+    "coachWorlds": {"alt":"El Coach Claudio Aires con camiseta azul de Brasil, apoyado en las cuerdas de un ring","caption":"Campeonato mundial, Ekaterimburgo, Rusia"},
     "ringFlags": {
       "alt": "Tres boxeadores posando en un ring bajo una fila de banderas de varios países",
       "caption": "En el ring entre asaltos"

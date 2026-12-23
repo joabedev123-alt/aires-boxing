@@ -4,7 +4,7 @@ import { mkdirSync } from "node:fs";
 
 const base = process.env.BASE_URL || "http://localhost:3000";
 const routes = ["/", "/about", "/programs", "/benefits", "/gym", "/career", "/gallery", "/location", "/partnerships", "/contact", "/privacy-policy"];
-const all = routes.flatMap((r) => [r, `/es${r === "/" ? "" : r}`]);
+const all = routes.flatMap((r) => [r, `/es${r === "/" ? "" : r}`, `/pt${r === "/" ? "" : r}`]);
 const problems = [];
 const fail = (msg) => problems.push(msg);
 mkdirSync("screenshots", { recursive: true });
@@ -50,7 +50,8 @@ for (const width of [320, 375, 390, 430, 768, 1024, 1280, 1440, 1920]) {
     if (r.wide.length) fail(`${path}@${width} clipped: ${r.wide.join(" | ")}`);
     if (r.h1 !== 1) fail(`${path}@${width} h1 count ${r.h1}`);
     if (r.empty) fail(`${path} empty links ${r.empty}`);
-    if (path.startsWith("/es") !== (r.lang === "es")) fail(`${path} lang ${r.lang}`);
+    const lang = path.startsWith("/es") ? "es" : path.startsWith("/pt") ? "pt-BR" : "en-US";
+    if (r.lang !== lang) fail(`${path} lang ${r.lang}`);
     r.links.forEach((l) => links.add(l));
     if (width === 1440 || width === 390) {
       await scrollAll(page);
@@ -98,6 +99,11 @@ for (const l of links) {
   const page = await open(1440, "/about");
   await page.getByRole("banner").getByRole("link", { name: "Español" }).first().click();
   await page.waitForURL("**/es/about");
+  await page.getByRole("banner").getByRole("link", { name: "English" }).first().click();
+  await page.waitForURL((u) => u.pathname === "/about");
+  await page.getByRole("banner").getByRole("link", { name: "Português (Brasil)" }).first().click();
+  await page.waitForURL("**/pt/about");
+  if (!(await page.getByRole("heading", { level: 1 }).innerText()).match(/treinador/i)) fail("portuguese content missing");
   await page.getByRole("banner").getByRole("link", { name: "English" }).first().click();
   await page.waitForURL((u) => u.pathname === "/about");
   await page.getByRole("button", { name: "Training" }).focus();

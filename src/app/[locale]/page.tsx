@@ -78,7 +78,7 @@ export default function Home({ params }: PageProps<"/[locale]">) {
         <div className="wrap grid items-center gap-14 lg:grid-cols-2 lg:gap-24">
           <Reveal className="relative mx-auto w-full max-w-[540px]">
             <div aria-hidden="true" className="absolute -bottom-4 -left-4 h-2/3 w-2/3 bg-orange" />
-            <Photo id="portrait" sizes="(min-width: 1024px) 540px, 100vw" frameClassName="aspect-[4/5] z-10" />
+            <Photo id="coachWorlds" sizes="(min-width: 1024px) 540px, 100vw" frameClassName="aspect-[4/5] z-10" />
             <p className="relative z-10 ml-auto -mt-8 w-fit bg-black px-5 py-3 font-display text-2xl font-extrabold uppercase text-offwhite">{site.coach}</p>
           </Reveal>
           <div>

@@ -1,13 +1,13 @@
 import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 import { getPathname } from "@/i18n/navigation";
-import { routing } from "@/i18n/routing";
+import { languageTags, ogLocales, routing, type Locale } from "@/i18n/routing";
 import { siteUrl, type PagePath } from "@/config/site";
 
 export const url = (path: PagePath, locale: string) => `${siteUrl}${getPathname({ href: path || "/", locale })}`.replace(/\/$/, "");
 
 export const alternates = (path: PagePath) => ({
-  ...Object.fromEntries(routing.locales.map((l) => [l, url(path, l)])),
+  ...Object.fromEntries(routing.locales.map((l) => [languageTags[l], url(path, l)])),
   "x-default": url(path, routing.defaultLocale),
 });
 
@@ -21,7 +21,7 @@ export async function pageMetadata(params: Promise<{ locale: string }>, path: Pa
     title: { absolute: title },
     description,
     alternates: { canonical: url(path, locale), languages: alternates(path) },
-    openGraph: { title, description, url: url(path, locale), siteName: "Aires Boxing", locale: locale === "es" ? "es_US" : "en_US", type: "website", images: [image] },
+    openGraph: { title, description, url: url(path, locale), siteName: "Aires Boxing", locale: ogLocales[locale as Locale], type: "website", images: [image] },
     twitter: { card: "summary_large_image", title, description, images: [image.url] },
   };
 }

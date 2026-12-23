@@ -5,7 +5,7 @@ import { routing } from "@/i18n/routing";
 import { Flag } from "@/components/ui/Flag";
 import { track } from "@/lib/track";
 
-const names = { en: "English", es: "Español" } as const;
+const names = { en: "English", es: "Español", pt: "Português (Brasil)" } as const;
 
 export function LanguageSwitcher({ className = "" }: { className?: string }) {
   const locale = useLocale();

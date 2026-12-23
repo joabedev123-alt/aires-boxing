@@ -1,6 +1,6 @@
 # AIRES BOXING
 
-Site institucional bilíngue (inglês em `/`, espanhol em `/es`) do projeto de boxe do Coach Claudio Aires, em Sandy, Utah.
+Site institucional em três idiomas (inglês em `/`, espanhol em `/es`, português do Brasil em `/pt`) do projeto de boxe do Coach Claudio Aires, em Sandy, Utah.
 
 ## Tecnologias
 Next.js 16 (App Router), React 19, TypeScript, Tailwind CSS 4, next-intl, React Hook Form + Zod, Bootstrap Icons (embutidos em SVG), Next Image. Animações em CSS.
@@ -47,7 +47,7 @@ Há validação no cliente e no servidor, honeypot e limite de 5 envios por IP a
 O mapa carrega só quando o visitante clica. Endereço e links ficam em `src/config/site.ts`.
 
 ## Idiomas e conteúdo
-Edite `messages/en.json` e `messages/es.json` com as mesmas chaves (`node scripts/check-messages.mjs` confere).
+Edite `messages/en.json`, `messages/es.json` e `messages/pt.json` com as mesmas chaves (`node scripts/check-messages.mjs` confere).
 Telefone, e-mail e endereço ficam em `src/config/site.ts`. O endereço também aparece no texto do FAQ e da página da academia nos dois arquivos de idioma.
 
 ## Fotografias

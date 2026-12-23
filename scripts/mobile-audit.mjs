@@ -2,7 +2,7 @@
 import { chromium } from "playwright";
 const base = process.env.BASE_URL || "http://localhost:3000";
 const b = await chromium.launch({ channel: process.env.PW_CHANNEL || "msedge" });
-for (const path of ["/", "/es", "/about", "/programs", "/benefits", "/gym", "/career", "/gallery", "/location", "/partnerships", "/contact", "/privacy-policy"]) {
+for (const path of ["/", "/es", "/pt", "/pt/career", "/about", "/programs", "/benefits", "/gym", "/career", "/gallery", "/location", "/partnerships", "/contact", "/privacy-policy"]) {
   const p = await b.newPage({ viewport: { width: 360, height: 780 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true, reducedMotion: "reduce" });
   await p.goto(base + path, { waitUntil: "load", timeout: 90000 });
   for (let y = 0; y < 40000; y += 700) { await p.evaluate((v) => scrollTo(0, v), y); await p.waitForTimeout(30); }

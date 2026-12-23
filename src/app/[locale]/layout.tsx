@@ -4,7 +4,7 @@ import Script from "next/script";
 import { notFound } from "next/navigation";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { getMessages, getTranslations, setRequestLocale } from "next-intl/server";
-import { routing } from "@/i18n/routing";
+import { languageTags, routing } from "@/i18n/routing";
 import { siteUrl } from "@/config/site";
 import { Header } from "@/components/navigation/Header";
 import { Footer } from "@/components/layout/Footer";
@@ -30,7 +30,7 @@ export default async function LocaleLayout({ children, params }: LayoutProps<"/[
   const gtm = process.env.NEXT_PUBLIC_GTM_ID;
 
   return (
-    <html lang={locale === "en" ? "en-US" : "es"} className={`${barlow.variable} ${inter.variable}`} data-scroll-behavior="smooth">
+    <html lang={languageTags[locale]} className={`${barlow.variable} ${inter.variable}`} data-scroll-behavior="smooth">
       <body>
         <NextIntlClientProvider messages={{ common, nav, photos, form, galleryPage }}>
           <a href="#main" className="btn btn-primary fixed left-3 top-3 z-50 -translate-y-24 focus:translate-y-0">{t("skip")}</a>
